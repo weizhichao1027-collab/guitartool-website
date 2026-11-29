@@ -17,7 +17,7 @@ The public App Store version is **1.1.5**. On 18 November 2026, Apple’s public
 
 [1.1.5 release and download notes](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/guitartool-1-1-5/) · [Theme and purchase help](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/themes-and-purchases/)
 
-Requires iOS/iPadOS 17+; the Watch companion requires watchOS 10+. Chinese voice counting is for iPhone/iPad only. The extra-large portrait widget requires iOS 27+ and system availability. The [public Google Play listing](https://play.google.com/store/apps/details?id=com.guitar123.toolbox) still showed Android and Wear OS **1.1.4** on 18 November 2026. Availability depends on the local store and device. App Store and Google Play theme purchases are separate.
+Requires iOS/iPadOS 17+; the Watch companion requires watchOS 10+. Chinese voice counting is for iPhone/iPad only. The extra-large portrait widget requires iOS 27+ and system availability. The [public Google Play listing](https://play.google.com/store/apps/details?id=com.guitar123.toolbox) now has Android and Wear OS **1.1.5**, published on 27 November 2026 and checked in production tracks on 29 November 2026. Availability depends on the local store and device. App Store and Google Play theme purchases are separate.
 [Voice-counting guide](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/voice-counting-metronome/) · [BPM and widget guide](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/metronome-bpm-widget/)
 
 [Silent-bar guide](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/silent-bar-metronome/) · [Tempo-stage guide](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/staged-tempo-training/)
@@ -32,7 +32,7 @@ Teachers can [send a specific chord shape to a student](https://weizhichao1027-c
 
 ## 中文介绍
 
-GuitarTool（吉他工具）的 App Store 公开版本是 1.1.5，新增机械花园和口袋爵士剧场，各自一次性购买，没有订阅。核心调音、节拍和和弦工具免费离线，使用分析保持关闭。Google Play 公开版本仍是 Android 与 Wear OS 1.1.4。
+GuitarTool（吉他工具）的 App Store 公开版本是 1.1.5，新增机械花园和口袋爵士剧场，各自一次性购买，没有订阅。核心调音、节拍和和弦工具免费离线，使用分析保持关闭。Google Play 公开版本也是 Android 与 Wear OS 1.1.5。
 
 [观看 B 站介绍](https://www.bilibili.com/video/BV1bY4d6GEkw/) · [中文支持](https://weizhichao1027-collab.github.io/guitartool-website/support/) · [English support](https://weizhichao1027-collab.github.io/guitartool-website/en/support/) · [Privacy policy](https://weizhichao1027-collab.github.io/GuitarTool-Privacy/)
 
@@ -52,6 +52,6 @@ npm run audit:pages
 
 ## Release maintenance
 
-The public policy now describes released 1.1.4. Earlier analytics opt-in preparation is superseded: this release has no analytics entry, does not initialize PostHog and sends no usage or diagnostic analytics. Historical test data is not automatically deleted. See the policy for requests and website-hosting scope.
+The public policy now describes released 1.1.5 on both stores. Play production tracks were checked on 29 November 2026. Earlier analytics opt-in preparation is superseded: this release has no analytics entry, does not initialize PostHog and sends no usage or diagnostic analytics. Historical test data is not automatically deleted. See the policy for requests and website-hosting scope.
 
 Run `npm test`, `npm run lint`, `npm run audit:dependencies`, `npm run build:pages`, `npm run audit:pages` and `npm run audit:release` before publishing. `public/release-1.1.4/sources.json` records source paths and SHA-256 for 35 current web images. Original artwork and capture inputs are retained in the companion App repository. Search notifications and deployment are not evidence of indexing or rankings.

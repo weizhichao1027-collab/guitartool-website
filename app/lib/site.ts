@@ -5,12 +5,12 @@ export const RELEASE_UPDATED = "2026-11-18";
 /** Apple public lookup currentVersionReleaseDate 2026-11-16T05:14:11Z. */
 export const RELEASE_PUBLISHED = "2026-11-16T13:14:11+08:00";
 export const PREVIOUS_RELEASE_UPDATED = "2026-10-26";
-export const ANDROID_PUBLIC_VERSION = "1.1.4";
+export const ANDROID_PUBLIC_VERSION = "1.1.5";
 export const PRIVACY_NOTICE_UPDATED = "2026-11-18";
 export const PRIVACY_NOTICE_GUIDE_SLUGS = ["offline-guitar-tools", "visual-metronome", "apple-watch-metronome"] as const;
 export const APP_STORE_URL = "https://apps.apple.com/app/id6761914163";
 export const GOOGLE_PLAY_URL = "https://play.google.com/store/apps/details?id=com.guitar123.toolbox";
-export const PLAY_RELEASE_VERIFIED = "2026-11-10";
+export const PLAY_RELEASE_VERIFIED = "2026-11-29";
 const APP_STORE_PROVIDER_TOKEN = "128747267";
 
 const CUSTOM_PRODUCT_PAGE_IDS = {

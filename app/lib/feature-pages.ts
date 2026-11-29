@@ -264,7 +264,7 @@ export const zhFeaturePages: LandingPage[] = [
       },
       {
         title: "这里使用的是灯光提示，不是相机流程",
-        body: "闪光灯节拍不会拍照、录像或分析画面。GuitarTool 的调音、节拍与和弦等核心练习工具可完全离线使用，无需账户、没有广告，也不会上传音频。App Store 当前公开版本 1.1.5 继续停用使用分析，不初始化 PostHog 或发送分析事件；四款基础主题免费。Apple 端十二套付费主题素材内置，购买后可离线使用。Google Play 公开版本仍是 1.1.4。后置闪光灯功能取决于兼容 iPhone 硬件；iPad 与 Apple Watch 继续使用各自的节拍器体验。",
+        body: "闪光灯节拍不会拍照、录像或分析画面。GuitarTool 的调音、节拍与和弦等核心练习工具可完全离线使用，无需账户、没有广告，也不会上传音频。App Store 当前公开版本 1.1.5 继续停用使用分析，不初始化 PostHog 或发送分析事件；四款基础主题免费。Apple 端十二套付费主题素材内置，购买后可离线使用。Google Play 公开版本也是 1.1.5。后置闪光灯功能取决于兼容 iPhone 硬件；iPad 与 Apple Watch 继续使用各自的节拍器体验。",
         points: ["不拍摄任何画面", "无账户、广告或追踪 SDK", "仅限兼容 iPhone 后置闪光灯"],
       },
     ],
