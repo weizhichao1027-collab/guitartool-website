@@ -1,0 +1,245 @@
+[
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/简体中文/06-外观与主题.png",
+    "output": "public/release-1.1.5/zh-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "363c8249bd1efc75253a4f18487faa524a4fb8de7a6e12008afc0988c2122c6e",
+    "outputSha256": "c5521fdb5e5e891f0c9ac3aa2c328901b7d95f1ca3b6e6dd323b951c0cd49f65"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/英语/06-外观与主题.png",
+    "output": "public/release-1.1.5/en-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "3487956178468c999d7449c7a4d192481702e06733d849f699b5b64cbed4b3f0",
+    "outputSha256": "cd5581da22d8198abe8c5413793af5db84d3b5a01f62d2da1996660acf89c721"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/繁体中文/06-外观与主题.png",
+    "output": "public/release-1.1.5/zh-hant-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "f8d9b9cea7b70efead5ee942ee73ed2a9efac8513000f2ed1d3f93e01136351d",
+    "outputSha256": "82f828d42fa17baf1ee249fd81afdc906112bc4b55656d248942f2d16b6e3b78"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/西班牙语/06-外观与主题.png",
+    "output": "public/release-1.1.5/es-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "43deef4e70fc769cf0b5fc6b5349e63d38f78cb5025b4a9c22bd9a9eb7ae47ca",
+    "outputSha256": "53de4802c40c7e7fde50cfcac135bcc6c0cc6df13dc7e55177407ddf5ab32b99"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/巴西葡萄牙语/06-外观与主题.png",
+    "output": "public/release-1.1.5/pt-br-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "ee3ef0da46b0f62fde6279d3e9e4fe437a14894a1ac130fd379095936062209d",
+    "outputSha256": "c8380a64a02b22008102644abac3944833479c0172f313fc9e6d72a12ea2a7d7"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/法语/06-外观与主题.png",
+    "output": "public/release-1.1.5/fr-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "502d67cbbdd3d735388cb8b2480684127f136006c344209b2bf0e68359ba7252",
+    "outputSha256": "86281eede380e417ebfe511509dbfe10b276ac9e6cbdcd6f2f69e79504c08624"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/德语/06-外观与主题.png",
+    "output": "public/release-1.1.5/de-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "2d80b54b110ab63ad40bed47df8e056848d8e4a12d3d19c26d80a5b58ad012ef",
+    "outputSha256": "84a2e760621b61d26ff54210f38b6c2bd38dd628da92a141f0afa744f2e86304"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/意大利语/06-外观与主题.png",
+    "output": "public/release-1.1.5/it-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "7a040bfb58a412837de17907c9b5fd6af59d57d76fc6bcc8ea81bf1c59ce5d60",
+    "outputSha256": "7339a5174df88ec25a38ecfc630d010199daf08132caff49e7ccb7ea288fe227"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/日语/06-外观与主题.png",
+    "output": "public/release-1.1.5/ja-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "8704a423d1c8cf1d343cd99aeb7d6da6111088324b60dbf473e984bfc0076b1c",
+    "outputSha256": "68ed70e247459bb1906a04cee0d6c7b56af50108f86f2800e8027ddad166d2eb"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/韩语/06-外观与主题.png",
+    "output": "public/release-1.1.5/ko-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "1121b62d8b92415595a06e9d017213b57cebef524f2a5c3ba5fdb3a70550cf28",
+    "outputSha256": "4d448f34beba822ba10b07736df513736203305a6638af471c6ff260d032a209"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/俄语/06-外观与主题.png",
+    "output": "public/release-1.1.5/ru-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "64c3f7cc0a467fd69755a51fa3f9b9b6f01889340bd751004a7222414d0f5b66",
+    "outputSha256": "3f2c9a530a83aafb49d7fc7b32f2ebb91e29e1a32f220c735a06ffb5d93522e7"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/土耳其语/06-外观与主题.png",
+    "output": "public/release-1.1.5/tr-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "9972a2aa4751ff4d3b638121454546a31afc102755af82dd55280cd1600c45a4",
+    "outputSha256": "3b412bc9de16c6dec30e7f2a68595d49926a2e2f83e98e05a9739db61b815fcd"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/阿拉伯语/06-外观与主题.png",
+    "output": "public/release-1.1.5/ar-themes.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 06-外观与主题, delivered 2026-11-16",
+    "sourceSha256": "9c994f321ce014824b4dafa234647a21d549df502c945726ecfd966c52b6a593",
+    "outputSha256": "69683097966cd25f08ba1d0e31767a94d2e00d62a8e0d1e8ae3883e127e18f74"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/简体中文/01-总览.png",
+    "output": "public/release-1.1.5/zh-hero.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 01-总览.png, delivered 2026-11-16",
+    "sourceSha256": "ee8aebc9d17976cace26ba11baa307b3757553724ee56c796a0674e5323eb5b1",
+    "outputSha256": "0f51be68f34b88462c528cd95549390201eb29c192c1e44b0d86e43396f164c2"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/简体中文/03-节拍器.png",
+    "output": "public/release-1.1.5/zh-metronome.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 03-节拍器.png, delivered 2026-11-16",
+    "sourceSha256": "9960afc23633d927a8c5a1943c3e8a551ec9696d72b7044ebc084efe96553ef5",
+    "outputSha256": "78f4dda76348f700946207e14cc3357985784f566fde4fcd1c4ea885ffd87c51"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/简体中文/04-和弦库.png",
+    "output": "public/release-1.1.5/zh-chords.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 04-和弦库.png, delivered 2026-11-16",
+    "sourceSha256": "7451f86e43f98dea08103faa3cc743613aad66ac5b80d3f5ad01448dbc8ac75d",
+    "outputSha256": "b3a72603c5bcff142636b05c94739c248e53bb5b7a28e18ddc1256ce25c116ba"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/简体中文/05-练习训练.png",
+    "output": "public/release-1.1.5/zh-training.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 05-练习训练.png, delivered 2026-11-16",
+    "sourceSha256": "b434eb67ed0bb5e9187bdf2326fd9caf8fbf53e5659b95d1dbce3bed130ad214",
+    "outputSha256": "266f8be610e07bdf39e232fc114de184b4fc4069a4969b3e53cd6aa9fa1e90c8"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/简体中文/07-手机小组件.png",
+    "output": "public/release-1.1.5/zh-widgets.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 07-手机小组件.png, delivered 2026-11-16",
+    "sourceSha256": "64ce2ddd1cd736c85c24b0a896efd2889f116dde83ea34baba005760080b891e",
+    "outputSha256": "93536b1e9646b62b527f70d7c3bee4b90295deea50e463aff0fa792c51d77905"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/简体中文/08-多设备支持.png",
+    "output": "public/release-1.1.5/zh-devices.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 08-多设备支持.png, delivered 2026-11-16",
+    "sourceSha256": "4d015718e1862028a617fc0f220586127356abecb8ac4802fcdf1e799c988219",
+    "outputSha256": "a36d42cc33413bcc4df6bf7a76e54ed2705b31c1e1bfd81908f73e2091398543"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/英语/01-总览.png",
+    "output": "public/release-1.1.5/en-hero.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 01-总览.png, delivered 2026-11-16",
+    "sourceSha256": "8190c389e0e91d32694697c7834b77c7d851d1086366b78a2a278ac511ef0f84",
+    "outputSha256": "d082d06df54c28e308615c0bb6e3f01c952dd62a15d3aa2e3a7a95adc5042065"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/英语/03-节拍器.png",
+    "output": "public/release-1.1.5/en-metronome.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 03-节拍器.png, delivered 2026-11-16",
+    "sourceSha256": "14fb1b0facb11084af88144ac96d78cdc6ba45291a03198d0f361c18bd53634f",
+    "outputSha256": "61d92fa58b3bbc788c7669341a247b1c35d3da30e597603f86b85a98bd9db889"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/英语/04-和弦库.png",
+    "output": "public/release-1.1.5/en-chords.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 04-和弦库.png, delivered 2026-11-16",
+    "sourceSha256": "489a9811e819356ca687a56ca64f0f955fcd9b4413025a617ce8d01e13be2703",
+    "outputSha256": "6a3f42997cc04d70f7d2094d1405a634873793be5f77eb7061a47cc20f8323ea"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/英语/05-练习训练.png",
+    "output": "public/release-1.1.5/en-training.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 05-练习训练.png, delivered 2026-11-16",
+    "sourceSha256": "341a2687d10ce031cf47a166a9e3f4b5581b1313587185f58ed04ee65e5ce9b8",
+    "outputSha256": "85b0d824092e39a48d5b10e907829cea7ce50716eb28a7cf1f28ee61a8faa8dc"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/英语/07-手机小组件.png",
+    "output": "public/release-1.1.5/en-widgets.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 07-手机小组件.png, delivered 2026-11-16",
+    "sourceSha256": "5ad51a56c54b01b2f0cadd0a3560eeb51b5a4a0bed08aa6079093da6efcc3edd",
+    "outputSha256": "61f2a7ba9bb48c0b15b3ddb0419178d4b78db15abbede47ecf3e98d2717db175"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/成品预览图/苹果手机/英语/08-多设备支持.png",
+    "output": "public/release-1.1.5/en-devices.webp",
+    "width": 660,
+    "height": 1434,
+    "provenance": "App Store 1.1.5 phone screenshot 08-多设备支持.png, delivered 2026-11-16",
+    "sourceSha256": "5e45308f75ea21e6892ff2d0fe88e03c839824fa1c03138515d99eebc539a750",
+    "outputSha256": "de29921490e900710907f2802e64cdef6333dcccb3e8cdb74973befb72d9ed42"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/native/phone/zh-Hans/garden.png",
+    "output": "public/release-1.1.5/zh-kinetic-garden.webp",
+    "width": 660,
+    "height": 1435,
+    "provenance": "Native 1.1.5 capture of Kinetic Garden, zh-Hans, used as the theme-gallery still",
+    "sourceSha256": "4b2b07155a006b2dc554fc504bfd9293036025d7f816ec8e2e28670bfcf8de7b",
+    "outputSha256": "c36304e269fa461d1417a28d130b8122353a8dc2160f51aa5de7c69bafc9cb2c"
+  },
+  {
+    "source": "../docs/design/app-store-2026-11-16/native/phone/zh-Hans/jazz.png",
+    "output": "public/release-1.1.5/zh-pocket-jazz-theater.webp",
+    "width": 660,
+    "height": 1435,
+    "provenance": "Native 1.1.5 capture of Pocket Jazz Theater, zh-Hans, used as the theme-gallery still",
+    "sourceSha256": "8b3680bc1ea48467e35617a89f3d4829f175dfe6d78e531789fa8ce51e3c8a93",
+    "outputSha256": "d77661cbd761223c34b951ac9e233caddb271299cf2c343d03bee716e6fbd4f0"
+  }
+]

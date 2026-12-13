@@ -14,6 +14,10 @@ export const metadata: Metadata = {
 };
 
 const assets = [
+  { title: "1.1.5 Themes \u00b7 English", file: "/release-1.1.5/en-themes.webp", preview: "/release-1.1.5/en-themes.webp", detail: "WebP · App Store production artwork · 1.1.5", width: 660, height: 1434 },
+  { title: "1.1.5 Rhythm training \u00b7 English", file: "/release-1.1.5/en-training.webp", preview: "/release-1.1.5/en-training.webp", detail: "WebP · App Store production artwork · 1.1.5", width: 660, height: 1434 },
+  { title: "1.1.5 Themes \u00b7 Chinese", file: "/release-1.1.5/zh-themes.webp", preview: "/release-1.1.5/zh-themes.webp", detail: "WebP · App Store production artwork · 1.1.5", width: 660, height: 1434 },
+  { title: "1.1.5 Rhythm training \u00b7 Chinese", file: "/release-1.1.5/zh-training.webp", preview: "/release-1.1.5/zh-training.webp", detail: "WebP · App Store production artwork · 1.1.5", width: 660, height: 1434 },
   { title: "1.1.4 Themes \u00b7 English", file: "/release-1.1.4/en-themes.webp", preview: "/release-1.1.4/en-themes.webp", detail: "WebP · App Store production artwork · 1.1.4", width: 660, height: 1434 },
   { title: "1.1.4 Product overview \u00b7 English", file: "/release-1.1.4/en-hero.webp", preview: "/release-1.1.4/en-hero.webp", detail: "WebP · App Store production artwork · 1.1.4", width: 660, height: 1434 },
   { title: "1.1.4 Rhythm training \u00b7 English", file: "/release-1.1.4/en-training.webp", preview: "/release-1.1.4/en-training.webp", detail: "WebP · App Store production artwork · 1.1.4", width: 660, height: 1434 },

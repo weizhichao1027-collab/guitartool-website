@@ -36,7 +36,7 @@ const features = [
     title: "一个和弦，不止一种答案。",
     copy: "吉他与尤克里里各 855 个和弦名称，共收录 19,244 个指法。切换、编辑、识别和试听后，还能把当前按法保存或分享成清晰卡片。",
     points: ["固定五品视窗，纵览完整 20 品", "交互编辑、识别与真实试听", "和弦卡片预览、保存与系统分享"],
-    image: "/release-1.1.4/zh-chords.webp",
+    image: "/release-1.1.5/zh-chords.webp",
     alt: "GuitarTool 吉他与尤克里里和弦库展示",
     tone: "blush",
   },
@@ -135,11 +135,11 @@ export default function Home() {
         <div>
           <p className="eyebrow"><span /> App Store 1.1.5 现已上架 · 2026 年 11 月 16 日</p>
           <h2 id="release114-heading">下一首，<br />换个场景练。</h2>
-          <p>机械花园和口袋爵士剧场可以先预览，再分别一次性购买。四款基础外观和核心工具依然免费，没有订阅。下方图片仍是 1.1.4 的商店主题图，没有画出这两套新主题。</p>
+          <p>机械花园和口袋爵士剧场可以先预览，再分别一次性购买。四款基础外观和核心工具依然免费，没有订阅。旁边是 1.1.5 的商店主题图，十二套主题都在里面。</p>
           <p>1.1.5 同时改进购买、恢复购买和取消的处理，并调整 13 种语言与不同屏幕的布局。使用分析保持关闭，练习音频留在本机。Google Play 公开版本也是 1.1.5。</p>
           <Link className="textCta" href="/guides/guitartool-1-1-5/">查看 1.1.5 更新与设备支持 →</Link>
         </div>
-        <Image src={assetPath("/release-1.1.4/zh-themes.webp")} alt="GuitarTool 1.1.4 中文主题商店预览" width={660} height={1434} sizes="(max-width: 700px) 85vw, 416px" />
+        <Image src={assetPath("/release-1.1.5/zh-themes.webp")} alt="GuitarTool 1.1.5 中文主题商店预览，包含机械花园和口袋爵士剧场" width={660} height={1434} sizes="(max-width: 700px) 85vw, 416px" />
       </section>
 
       <section className="ticker" aria-label="主要功能">
@@ -203,7 +203,7 @@ export default function Home() {
         <div className="introVideoCopy">
           <p className="eyebrow"><span /> 36 秒完整介绍</p>
           <h2>先看它如何融入练习，<br />再决定从哪里开始。</h2>
-          <p>横屏版适合桌面与大屏观看，移动端会自动使用中文竖屏版。视频展示调音、节拍、和弦卡片与多设备核心体验；视频为早期核心功能演示，未展示后来新增的人声、小组件尺寸或 1.1.4、1.1.5 的主题。下方训练图来自 1.1.4 商店素材。</p>
+          <p>横屏版适合桌面与大屏观看，移动端会自动使用中文竖屏版。视频展示调音、节拍、和弦卡片与多设备核心体验；视频为早期核心功能演示，未展示后来新增的人声、小组件尺寸或 1.1.4、1.1.5 的主题。下方训练图来自 1.1.5 商店素材。</p>
         </div>
         <div className="introVideoFrame">
           <video controls playsInline preload="metadata" aria-label="GuitarTool 中文完整介绍视频">
@@ -222,9 +222,9 @@ export default function Home() {
           <p>支持 20–500 BPM，每阶段 1–64 小节，配置可保存为自定义预设。训练功能在 iPhone 和 iPad 上免费、离线使用。</p>
           <Link className="textCta" href="/guides/silent-bar-metronome/">静音小节怎么练 →</Link><br />
           <Link className="textCta" href="/guides/staged-tempo-training/">设置分段速度训练 →</Link>
-          <p>1.1.4 商店训练预览；人声控件的使用步骤见操作指南。</p>
+          <p>1.1.5 商店训练预览；人声控件的使用步骤见操作指南。</p>
         </div>
-        <Image src={assetPath("/release-1.1.4/zh-training.webp")} alt="GuitarTool 1.1.4 商店节奏训练预览" width={660} height={1434} sizes="(max-width: 700px) 85vw, 416px" />
+        <Image src={assetPath("/release-1.1.5/zh-training.webp")} alt="GuitarTool 1.1.5 商店节奏训练预览" width={660} height={1434} sizes="(max-width: 700px) 85vw, 416px" />
       </section>
 
       <section className="extras shell sectionPad">
@@ -263,9 +263,9 @@ export default function Home() {
 
       <section className="themeGallery sectionPad" id="paid-themes" aria-labelledby="paid-themes-heading">
         <div className="shell themeGalleryIntro">
-          <p className="eyebrow"><span /> 主题展厅 · 已有截图的十套界面</p>
-          <h2 id="paid-themes-heading">同一个节拍器，<br />先看这十种练习氛围。</h2>
-          <p>下面是已有真实界面截图的十套付费主题。App Store 1.1.5 另外加入机械花园和口袋爵士剧场；这两套还没有放进这组旧截图。每套分别购买。四款基础主题仍免费。</p>
+          <p className="eyebrow"><span /> 主题展厅 · 十二套界面</p>
+          <h2 id="paid-themes-heading">同一个节拍器，<br />十二种练习氛围。</h2>
+          <p>下面是十二套付费主题的界面。机械花园和口袋爵士剧场来自 1.1.5 的原生截图，其余主题沿用各自界面仍在使用的截图。每套分别购买。四款基础主题仍免费。</p>
         </div>
         <div className="shell themeGalleryGrid">
           {paidThemes.map((theme, index) => (
@@ -296,7 +296,7 @@ export default function Home() {
             <div className="devicePills"><span>iPhone</span><span>iPad</span><span>Apple Watch</span><span>Android</span><span>Wear OS</span></div>
           </div>
           <div className="devicesMedia">
-            <Image src={assetPath("/release-1.1.4/zh-devices.webp")} alt="GuitarTool 在 iPhone、iPad 与 Apple Watch 上运行" width={833} height={1800} sizes="(max-width: 850px) 90vw, 520px" />
+            <Image src={assetPath("/release-1.1.5/zh-devices.webp")} alt="GuitarTool 1.1.5 在 iPhone、iPad 与 Apple Watch 上运行" width={660} height={1434} sizes="(max-width: 850px) 90vw, 520px" />
           </div>
         </div>
       </section>

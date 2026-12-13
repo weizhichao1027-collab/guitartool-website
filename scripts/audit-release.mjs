@@ -30,7 +30,7 @@ for (const locale of locales) {
   assert.ok(/<meta name="description" content="[^"]*1\.1\.5/.test(html), `Stale release description: ${locale}`);
   assert.ok(html.includes('iOS 27'), `Missing widget system limit: ${locale}`);
   assert.ok(html.includes('1.1.5'), `Missing release: ${locale}`);
-  assert.ok(html.includes(`/release-1.1.4/${locale || 'zh'}-themes.webp`), `Missing localized screenshot: ${locale}`);
+  assert.ok(html.includes(`/release-1.1.5/${locale || 'zh'}-themes.webp`), `Missing localized screenshot: ${locale}`);
   assert.equal([...html.matchAll(/<link rel="alternate" hrefLang=/g)].length, 14, `Expected 13 languages + x-default: ${locale}`);
 }
 for (const prefix of ['', '/en']) {
@@ -66,7 +66,7 @@ for (const prefix of ['', '/en']) {
     assert.ok(!html.includes('ppid='), `Release/purchase guide must use main product listing: ${url}`);
   }
   const home = await readFile(path.join(root, prefix, 'index.html'), 'utf8');
-  assert.equal((home.match(/class="themeTile themeTile-/g) ?? []).length, 10, 'Expected ten real theme previews');
+  assert.equal((home.match(/class="themeTile themeTile-/g) ?? []).length, 12, 'Expected twelve real theme previews');
   for (const slug of ['plush-practice-room', 'oddball-rehearsal', 'zero-gravity-circus']) assert.ok(home.includes(`/release-1.1.4/zh-${slug}.webp`), slug);
   const support = await readFile(path.join(root, prefix, 'support', 'index.html'), 'utf8');
   assert.ok(support.includes('themes-and-purchases') && support.includes('Android') && support.includes('PostHog'), 'Incomplete support scope');

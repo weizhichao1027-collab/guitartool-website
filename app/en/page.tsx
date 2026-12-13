@@ -42,7 +42,7 @@ const features = [
     title: "More than a click.\nA rhythm trainer that grows with you.",
     copy: "Set 20–500 BPM, time signatures, note values, accents and subdivisions. Combine timers, swing, progressive tempo and rear-flash beat cues into a routine that is truly yours.",
     points: ["Tap tempo and practice presets", "Four subdivisions and eighth-note swing", "Flash all main beats or accents only, with three intensities"],
-    image: "/release-1.1.4/en-metronome.webp",
+    image: "/release-1.1.5/en-metronome.webp",
     alt: "GuitarTool metronome with presets, timer, swing and progressive tempo",
     tone: "aqua",
   },
@@ -62,7 +62,7 @@ const features = [
     title: "One chord can have\nmore than one answer.",
     copy: "Explore 855 chord names for both guitar and ukulele, with 19,244 fingerings in total. Move, edit, identify and hear a voicing, then save or share the exact shape as a clear chord card.",
     points: ["Five-fret viewport across all 20 frets", "Interactive editing, recognition and playback", "Preview, save and system-share chord cards"],
-    image: "/release-1.1.4/en-chords.webp",
+    image: "/release-1.1.5/en-chords.webp",
     alt: "GuitarTool guitar and ukulele chord library",
     tone: "blush",
   },
@@ -136,7 +136,7 @@ export default function EnglishHome() {
           <div className="orb orbOne" /><div className="orb orbTwo" />
           <div className="visualCard">
             <div className="visualTopline"><span>20–500 BPM</span><span>13 LANGUAGES</span></div>
-            <Image className="heroShot" src={assetPath("/release-1.1.4/en-metronome.webp")} alt="GuitarTool metronome in English" width={833} height={1800} priority />
+            <Image className="heroShot" src={assetPath("/release-1.1.5/en-metronome.webp")} alt="GuitarTool 1.1.5 metronome in English" width={660} height={1434} priority />
           </div>
           <div className="floatingNote noteOne"><b>01</b><span>Precise rhythm<br /><small>Steady from the first beat</small></span></div>
           <div className="floatingNote noteTwo"><b>♪</b><span>Your sound<br /><small>Stays on your device</small></span></div>
@@ -147,11 +147,11 @@ export default function EnglishHome() {
         <div>
           <p className="eyebrow"><span /> APP STORE 1.1.5 · 16 NOVEMBER 2026</p>
           <h2 id="release114-heading">A new scene.<br />Your next song.</h2>
-          <p>Preview Kinetic Garden and Pocket Jazz Theater, then buy each once if you want it. Four basic looks and the core tools stay free. There is no subscription. The image beside this text is 1.1.4 store artwork and does not show the two new themes.</p>
+          <p>Preview Kinetic Garden and Pocket Jazz Theater, then buy each once if you want it. Four basic looks and the core tools stay free. There is no subscription. The image beside this text is the 1.1.5 store artwork, and all twelve themes are in it.</p>
           <p>Version 1.1.5 also improves purchase, restore and cancellation handling, and refines text and layouts. Usage analytics stays off, and practice audio stays on the device. Google Play’s public version is also 1.1.5.</p>
           <Link className="textCta" href="/en/guides/guitartool-1-1-5/">Read the 1.1.5 release and download notes →</Link>
         </div>
-        <Image src={assetPath("/release-1.1.4/en-themes.webp")} alt="GuitarTool 1.1.4 English theme App Store artwork" width={660} height={1434} sizes="(max-width: 700px) 85vw, 416px" />
+        <Image src={assetPath("/release-1.1.5/en-themes.webp")} alt="GuitarTool 1.1.5 English theme App Store artwork, including Kinetic Garden and Pocket Jazz Theater" width={660} height={1434} sizes="(max-width: 700px) 85vw, 416px" />
       </section>
 
       <section className="ticker" aria-label="Key features"><div><span>GUITAR</span><i>✦</i><span>UKULELE</span><i>✦</i><span>TUNER</span><i>✦</i><span>METRONOME</span><i>✦</i><span>CHORDS</span><i>✦</i><span>BASIC THEMES</span></div></section>
@@ -187,7 +187,7 @@ export default function EnglishHome() {
       <section className="numbers"><div className="shell numbersGrid"><div><strong>20–500</strong><span>precise BPM range</span></div><div><strong>430–446</strong><span>Hz calibration</span></div><div><strong>19,244</strong><span>guitar & ukulele fingerings</span></div><div><strong>1–12</strong><span>beats per bar</span></div></div></section>
 
       <section className="introVideoSection shell sectionPad">
-        <div className="introVideoCopy"><p className="eyebrow"><span /> Full product tour in 36 seconds</p><h2>See how the tools fit into practice before choosing where to begin.</h2><p>The landscape edit is designed for desktop and larger screens; mobile automatically receives the English portrait edit. It covers the core tuning, rhythm, chord-card, widget and multi-device experience. This earlier tour does not show later voice controls, newer widget sizes, or the themes added in 1.1.4 and 1.1.5. The training image below is 1.1.4 store artwork.</p></div>
+        <div className="introVideoCopy"><p className="eyebrow"><span /> Full product tour in 36 seconds</p><h2>See how the tools fit into practice before choosing where to begin.</h2><p>The landscape edit is designed for desktop and larger screens; mobile automatically receives the English portrait edit. It covers the core tuning, rhythm, chord-card, widget and multi-device experience. This earlier tour does not show later voice controls, newer widget sizes, or the themes added in 1.1.4 and 1.1.5. The training image below is 1.1.5 store artwork.</p></div>
         <div className="introVideoFrame"><video controls playsInline preload="metadata" aria-label="GuitarTool full English introduction"><source src={assetPath("/media-kit/video/GuitarTool-Full-Intro-en-480x854.mp4")} media="(max-width: 700px)" type="video/mp4" /><source src={assetPath("/media-kit/video/GuitarTool-Full-Intro-en-854x480.mp4")} type="video/mp4" /></video></div>
       </section>
 
@@ -200,9 +200,9 @@ export default function EnglishHome() {
           <p>Set 20–500 BPM and 1–64 bars per stage, then save the setup as a custom preset. Training is free and works offline on iPhone and iPad.</p>
           <Link className="textCta" href="/en/guides/silent-bar-metronome/">Practise with silent bars →</Link><br />
           <Link className="textCta" href="/en/guides/staged-tempo-training/">Set up tempo stages →</Link>
-          <p>Training artwork supplied for the 1.1.4 App Store listing. Voice controls are explained in the guide.</p>
+          <p>Training artwork supplied for the 1.1.5 App Store listing. Voice controls are explained in the guide.</p>
         </div>
-        <Image src={assetPath("/release-1.1.4/en-training.webp")} alt="GuitarTool 1.1.4 rhythm training App Store artwork" width={660} height={1434} sizes="(max-width: 700px) 85vw, 416px" />
+        <Image src={assetPath("/release-1.1.5/en-training.webp")} alt="GuitarTool 1.1.5 rhythm training App Store artwork" width={660} height={1434} sizes="(max-width: 700px) 85vw, 416px" />
       </section>
 
       <section className="extras shell sectionPad">
@@ -222,9 +222,9 @@ export default function EnglishHome() {
 
       <section className="themeGallery sectionPad" id="paid-themes" aria-labelledby="paid-themes-heading">
         <div className="shell themeGalleryIntro">
-          <p className="eyebrow"><span /> Theme Gallery · Ten interfaces with screenshots</p>
-          <h2 id="paid-themes-heading">One metronome.<br />Ten looks already pictured.</h2>
-          <p>These are the ten paid themes that already have interface screenshots. App Store 1.1.5 also adds Kinetic Garden and Pocket Jazz Theater, which are not in this older set of images. Each theme is a separate purchase. Four basic looks remain free.</p>
+          <p className="eyebrow"><span /> Theme Gallery · Twelve interfaces</p>
+          <h2 id="paid-themes-heading">One metronome.<br />Twelve practice looks.</h2>
+          <p>These are the twelve paid themes. Kinetic Garden and Pocket Jazz Theater use 1.1.5 native captures. The earlier themes keep the interface stills that still match them. Each theme is a separate purchase. Four basic looks remain free.</p>
         </div>
         <div className="shell themeGalleryGrid">
           {paidThemes.map((theme, index) => (
@@ -249,7 +249,7 @@ export default function EnglishHome() {
       <section className="devices sectionPad" id="devices">
         <div className="shell devicesGrid">
           <div className="devicesCopy"><div className="sectionIndex light">04 / EVERYWHERE</div><h2>Your practice<br />travels with you.</h2><p>Reach for iPhone, see more on iPad, or start a beat or tune from Apple Watch. Android phones and Wear OS use the public Google Play release, version 1.1.5. The Watch tuner covers guitar, ukulele, bass and chromatic modes; metronome audio can continue when the wrist lowers on an approved background route.</p><div className="devicePills"><span>iPhone</span><span>iPad</span><span>Apple Watch</span><span>Android</span><span>Wear OS</span></div></div>
-          <div className="devicesMedia"><Image src={assetPath("/release-1.1.4/en-devices.webp")} alt="GuitarTool on iPhone, iPad and Apple Watch in English" width={833} height={1800} sizes="(max-width: 850px) 90vw, 520px" /></div>
+          <div className="devicesMedia"><Image src={assetPath("/release-1.1.5/en-devices.webp")} alt="GuitarTool 1.1.5 on iPhone, iPad and Apple Watch in English" width={660} height={1434} sizes="(max-width: 850px) 90vw, 520px" /></div>
         </div>
       </section>
 

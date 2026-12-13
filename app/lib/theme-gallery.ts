@@ -9,8 +9,13 @@ export const paidThemes = [
   { slug: "oddball-rehearsal", zh: "怪兽排练室", en: "Oddball Rehearsal", zhMood: "黏土角色与活泼节拍", enMood: "Clay characters and playful beats", ext: "webp" },
   { slug: "zero-gravity-circus", zh: "失重马戏团", en: "Zero Gravity Circus", zhMood: "木偶舞台与空中节奏", enMood: "A puppet stage and airborne rhythm", ext: "webp" },
   { slug: "plush-practice-room", zh: "布偶练习室", en: "Plush Practice Room", zhMood: "布面刺绣与猫咪陪练", enMood: "Embroidered fabric and a kitten companion", ext: "webp" },
+  { slug: "kinetic-garden", zh: "机械花园", en: "Kinetic Garden", zhMood: "发条花鸟与暖色纸面", enMood: "Clockwork flowers on warm paper · Chinese UI shown", ext: "webp" },
+  { slug: "pocket-jazz-theater", zh: "口袋爵士剧场", en: "Pocket Jazz Theater", zhMood: "小剧场角色与爵士舞台", enMood: "A pocket jazz stage · Chinese UI shown", ext: "webp" },
 ] as const;
 
+const release115Themes = new Set<string>(["kinetic-garden", "pocket-jazz-theater"]);
+
 export function themeImage(theme: (typeof paidThemes)[number]) {
-  return `/release-1.1.4/zh-${theme.slug}.webp`;
+  const release = release115Themes.has(theme.slug) ? "1.1.5" : "1.1.4";
+  return `/release-${release}/zh-${theme.slug}.webp`;
 }
