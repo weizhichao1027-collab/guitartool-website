@@ -67,70 +67,70 @@ const localePageTemplates: Array<Omit<LocalePage, "description" | "versionUpdate
 
 const latestUpdate: Record<string, { title: string; body: string; description: string; screenshotCaption: string }> = {
   "zh-hant": {
-    "title": "機械花園與口袋爵士劇場",
-    "body": "App Store 公開版本 1.1.5 已可下載。新增機械花園與口袋爵士劇場，各自可先預覽，再一次性購買，沒有訂閱。購買、恢復與取消的處理已改進；13 種語言與各螢幕布局有調整。iPad 在系統提供該尺寸時可使用橫向超大主畫面小工具。核心工具與四款基本外觀免費；Apple 端現有十二套獨立付費主題，素材內建。使用分析維持關閉，音訊不上傳。Google Play 公開版本也是 Android／Wear OS 1.1.5，同樣有這兩套一次性主題，購買仍與 App Store 分開。直式超大小工具仍需 iOS 27+ 且由系統提供。",
-    "description": "GuitarTool：App Store 1.1.5 已可下載，免費離線調音、節拍與和弦。機械花園與口袋爵士劇場為一次性購買。Google Play 公開版也是 Android／Wear OS 1.1.5。無廣告、無使用分析。",
-    "screenshotCaption": "1.1.5 商店主題圖，包含機械花園與口袋爵士劇場。"
+    "title": "鎖定畫面節拍器與手錶複雜功能",
+    "body": "App Store 公開版本是 1.1.6，2026 年 12 月 14 日 00:56（中國時間）起可下載。鎖定畫面可加入圓形、矩形或單行節拍器，顯示目前速度，點按後打開節拍器。Apple Watch 錶面可加入複雜功能，顯示速度和拍號。這些顯示使用裝置上已有的節拍設定，不上傳音訊，也不啟用使用分析。十二套一次性主題與 1.1.5 相同，沒有訂閱。Google Play 公開版本仍是 Android／Wear OS 1.1.5。旁邊的圖仍是 1.1.5 的商店主題圖，1.1.6 沒有更換預覽圖。直式超大主畫面小工具仍需 iOS 27+。",
+    "description": "GuitarTool：App Store 1.1.6 已可下載，含鎖定畫面節拍器與 Apple Watch 錶面複雜功能。免費離線調音、節拍與和弦。Google Play 公開版仍是 Android／Wear OS 1.1.5。無廣告、無使用分析。",
+    "screenshotCaption": "商店預覽仍使用 1.1.5 主題圖，包含機械花園與口袋爵士劇場。1.1.6 沒有更換這張圖。"
   },
   "es": {
-    "title": "Jardín mecánico y Teatro de jazz de bolsillo",
-    "body": "La versión pública de App Store es la 1.1.5. Añade Jardín mecánico y Teatro de jazz de bolsillo: se pueden previsualizar y comprar por separado, una sola vez, sin suscripción. Mejora compras, restauraciones y cancelaciones, el texto en 13 idiomas y los diseños. El iPad puede mostrar un widget horizontal extragrande cuando el sistema ofrece ese tamaño. Las herramientas y cuatro estilos básicos siguen gratis; en Apple hay doce temas de pago con recursos incluidos. Sin analítica de uso ni envío de audio. Google Play también ofrece Android y Wear OS 1.1.5, con esos dos temas de compra única y compras separadas. El widget vertical extragrande requiere iOS 27+ cuando el sistema lo ofrece.",
-    "description": "GuitarTool: App Store 1.1.5, afinador, metrónomo y acordes gratis sin conexión. Jardín mecánico y Teatro de jazz de bolsillo son compras únicas. Google Play también muestra Android y Wear OS 1.1.5. Sin anuncios ni analítica.",
-    "screenshotCaption": "Imagen de temas de la App Store 1.1.5, con Jardín mecánico y Teatro de jazz de bolsillo."
+    "title": "Metrónomo en la pantalla de bloqueo y complicaciones del reloj",
+    "body": "La versión pública de App Store es la 1.1.6, disponible desde el 14 de diciembre de 2026 a las 00:56, hora de China. La pantalla de bloqueo puede mostrar un metrónomo circular, rectangular o en línea con el tempo actual; al tocarlo se abre el metrónomo. La esfera del Apple Watch puede añadir complicaciones con el tempo y el compás. Esos datos ya están en el dispositivo: no se sube audio ni se activa la analítica. Siguen las doce compras únicas de la 1.1.5, sin suscripción. Google Play sigue ofreciendo Android y Wear OS 1.1.5. La imagen sigue siendo la del listado 1.1.5; la 1.1.6 no la sustituyó. El widget vertical extragrande sigue necesitando iOS 27+.",
+    "description": "GuitarTool: App Store 1.1.6, con metrónomo en la pantalla de bloqueo y complicaciones del Apple Watch. Afinador, metrónomo y acordes gratis sin conexión. Google Play sigue en Android y Wear OS 1.1.5. Sin anuncios ni analítica.",
+    "screenshotCaption": "La vista previa de la tienda sigue usando la imagen de temas de la 1.1.5, con Jardín mecánico y Teatro de jazz de bolsillo."
   },
   "pt-br": {
-    "title": "Jardim mecânico e Teatro de jazz de bolso",
-    "body": "A versão pública da App Store é a 1.1.5. Ela adiciona Jardim mecânico e Teatro de jazz de bolso, com prévia e compra única separada, sem assinatura. Melhora compras, restaurações e cancelamentos, o texto em 13 idiomas e os layouts. O iPad pode ter um widget horizontal extragrande quando o sistema oferece esse tamanho. Ferramentas e quatro visuais básicos continuam grátis; na Apple há doze temas pagos com recursos incluídos. Sem análise de uso ou envio de áudio. O Google Play também oferece Android e Wear OS 1.1.5, com esses dois temas de compra única e compras separadas. O widget vertical extragrande exige iOS 27+ quando o sistema o oferece.",
-    "description": "GuitarTool: App Store 1.1.5, afinador, metrônomo e acordes grátis offline. Jardim mecânico e Teatro de jazz de bolso são compras únicas. O Google Play também lista Android e Wear OS 1.1.5. Sem anúncios nem análise.",
-    "screenshotCaption": "Imagem de temas da App Store 1.1.5, com Jardim mecânico e Teatro de jazz de bolso."
+    "title": "Metrônomo na Tela Bloqueada e complicações do relógio",
+    "body": "A versão pública da App Store é a 1.1.6, disponível desde 14 de dezembro de 2026 às 00:56 no horário da China. A Tela Bloqueada pode mostrar um metrônomo circular, retangular ou em linha com o andamento atual; um toque abre o metrônomo. O mostrador do Apple Watch pode receber complicações com andamento e fórmula de compasso. Esses dados ficam no aparelho: não há envio de áudio nem análise de uso. As doze compras únicas da 1.1.5 continuam, sem assinatura. O Google Play segue em Android e Wear OS 1.1.5. A imagem ainda é a da ficha 1.1.5; a 1.1.6 não a trocou. O widget vertical extragrande ainda exige iOS 27+.",
+    "description": "GuitarTool: App Store 1.1.6, com metrônomo na Tela Bloqueada e complicações do Apple Watch. Afinador, metrônomo e acordes grátis offline. O Google Play segue em Android e Wear OS 1.1.5. Sem anúncios nem análise.",
+    "screenshotCaption": "A prévia da loja ainda usa a imagem de temas da 1.1.5, com Jardim mecânico e Teatro de jazz de bolso."
   },
   "fr": {
-    "title": "Jardin mécanique et Théâtre de jazz de poche",
-    "body": "La version publique de l’App Store est la 1.1.5. Elle ajoute Jardin mécanique et Théâtre de jazz de poche, à prévisualiser puis acheter séparément, une seule fois, sans abonnement. Les achats, restaurations et annulations, les textes en 13 langues et les mises en page sont affinés. L’iPad peut proposer un widget horizontal extra-large lorsque le système offre cette taille. Les outils et quatre styles de base restent gratuits ; Apple compte douze thèmes payants aux ressources intégrées. Aucune analyse d’utilisation ni envoi audio. Google Play propose aussi Android et Wear OS 1.1.5, avec ces deux thèmes en achat unique et des achats séparés. Le widget portrait extra-large demande iOS 27+ si le système le propose.",
-    "description": "GuitarTool : App Store 1.1.5, accordeur, métronome et accords gratuits hors ligne. Jardin mécanique et Théâtre de jazz de poche sont des achats uniques. Google Play affiche aussi Android et Wear OS 1.1.5. Sans publicité ni analyse.",
-    "screenshotCaption": "Image des thèmes App Store 1.1.5, avec Jardin mécanique et Théâtre de jazz de poche."
+    "title": "Métronome sur l’écran verrouillé et complications de la montre",
+    "body": "La version publique de l’App Store est la 1.1.6, disponible depuis le 14 décembre 2026 à 00:56, heure de Chine. L’écran verrouillé peut afficher un métronome circulaire, rectangulaire ou sur une ligne, avec le tempo actuel ; un toucher ouvre le métronome. Le cadran de l’Apple Watch peut ajouter des complications qui montrent le tempo et la mesure. Ces affichages lisent des réglages déjà sur l’appareil : aucun envoi audio, aucune analyse d’utilisation. Les douze achats uniques de la 1.1.5 restent, sans abonnement. Google Play propose toujours Android et Wear OS 1.1.5. L’image reste celle de la fiche 1.1.5 ; la 1.1.6 ne l’a pas remplacée. Le widget portrait extra-large demande toujours iOS 27+.",
+    "description": "GuitarTool : App Store 1.1.6, métronome sur l’écran verrouillé et complications Apple Watch. Accordeur, métronome et accords gratuits hors ligne. Google Play reste sur Android et Wear OS 1.1.5. Sans publicité ni analyse.",
+    "screenshotCaption": "L’aperçu de la boutique utilise encore l’image des thèmes 1.1.5, avec Jardin mécanique et Théâtre de jazz de poche."
   },
   "de": {
-    "title": "Mechanischer Garten und Jazztheater im Taschenformat",
-    "body": "Die öffentliche App-Store-Version ist 1.1.5. Sie ergänzt Mechanischer Garten und Jazztheater im Taschenformat zur Vorschau und als jeweils einmaligen Kauf ohne Abo. Käufe, Wiederherstellungen und Abbrüche, Texte in 13 Sprachen und Layouts wurden verfeinert. Das iPad kann ein extragroßes Querformat-Widget zeigen, wenn das System diese Größe anbietet. Werkzeuge und vier Basisdesigns bleiben kostenlos; bei Apple gibt es zwölf kostenpflichtige Themes mit enthaltenen Grafiken. Keine Nutzungsanalyse und keine Audio-Uploads. Google Play bietet ebenfalls Android und Wear OS 1.1.5 mit diesen beiden Einmalkäufen und getrennten Käufen. Das extragroße Hochformat-Widget braucht iOS 27+, sofern das System es anbietet.",
-    "description": "GuitarTool: App Store 1.1.5, kostenloses Offline-Stimmgerät, Metronom und Akkorde. Mechanischer Garten und Jazztheater im Taschenformat sind Einmalkäufe. Google Play zeigt ebenfalls Android und Wear OS 1.1.5. Keine Werbung oder Nutzungsanalyse.",
-    "screenshotCaption": "Theme-Bild aus dem App Store 1.1.5 mit Mechanischer Garten und Jazztheater im Taschenformat."
+    "title": "Metronom auf dem Sperrbildschirm und Watch-Komplikationen",
+    "body": "Die öffentliche App-Store-Version ist 1.1.6, verfügbar seit dem 14. Dezember 2026 um 00:56 chinesischer Zeit. Der Sperrbildschirm kann ein rundes, rechteckiges oder einzeiliges Metronom mit dem aktuellen Tempo zeigen; ein Tippen öffnet das Metronom. Auf dem Apple-Watch-Zifferblatt gibt es Komplikationen für Tempo und Taktart. Angezeigt werden Einstellungen, die schon auf dem Gerät liegen: kein Audio-Upload, keine Nutzungsanalyse. Die zwölf Einmalkäufe aus 1.1.5 bleiben, ohne Abo. Google Play zeigt weiterhin Android und Wear OS 1.1.5. Das Bild ist weiterhin das Store-Motiv von 1.1.5; 1.1.6 hat es nicht ersetzt. Das extragroße Hochformat-Widget braucht weiterhin iOS 27+.",
+    "description": "GuitarTool: App Store 1.1.6 mit Sperrbildschirm-Metronom und Apple-Watch-Komplikationen. Kostenloses Offline-Stimmgerät, Metronom und Akkorde. Google Play bleibt bei Android und Wear OS 1.1.5. Keine Werbung oder Nutzungsanalyse.",
+    "screenshotCaption": "Die Store-Vorschau nutzt weiter das Theme-Bild von 1.1.5 mit Mechanischer Garten und Jazztheater im Taschenformat."
   },
   "it": {
-    "title": "Giardino meccanico e Teatro jazz tascabile",
-    "body": "La versione pubblica dell’App Store è la 1.1.5. Aggiunge Giardino meccanico e Teatro jazz tascabile, con anteprima e acquisto una tantum separato, senza abbonamento. Migliora acquisti, ripristini e annullamenti, i testi in 13 lingue e i layout. L’iPad può mostrare un widget orizzontale extra-large quando il sistema offre quella dimensione. Gli strumenti e quattro stili di base restano gratis; su Apple ci sono dodici temi a pagamento con risorse incluse. Nessuna analisi di utilizzo o invio di audio. Google Play offre anche Android e Wear OS 1.1.5, con questi due temi in acquisto singolo e acquisti separati. Il widget verticale extra-large richiede iOS 27+ quando il sistema lo offre.",
-    "description": "GuitarTool: App Store 1.1.5, accordatore, metronomo e accordi gratis offline. Giardino meccanico e Teatro jazz tascabile sono acquisti una tantum. Google Play mostra anche Android e Wear OS 1.1.5. Senza pubblicità né analisi.",
-    "screenshotCaption": "Immagine dei temi per l’App Store 1.1.5, con Giardino meccanico e Teatro jazz tascabile."
+    "title": "Metronomo sulla schermata di blocco e complicazioni dell’orologio",
+    "body": "La versione pubblica dell’App Store è la 1.1.6, disponibile dal 14 dicembre 2026 alle 00:56 ora della Cina. La schermata di blocco può mostrare un metronomo circolare, rettangolare o su una riga con il tempo attuale; un tocco apre il metronomo. Il quadrante di Apple Watch può aggiungere complicazioni con tempo e indicazione di misura. Quei dati restano sul dispositivo: niente invio audio, niente analisi d’uso. Restano i dodici acquisti una tantum della 1.1.5, senza abbonamento. Google Play offre ancora Android e Wear OS 1.1.5. L’immagine è ancora quella della scheda 1.1.5; la 1.1.6 non l’ha sostituita. Il widget verticale extra-large richiede ancora iOS 27+.",
+    "description": "GuitarTool: App Store 1.1.6, metronomo sulla schermata di blocco e complicazioni Apple Watch. Accordatore, metronomo e accordi gratis offline. Google Play resta su Android e Wear OS 1.1.5. Senza pubblicità né analisi.",
+    "screenshotCaption": "L’anteprima dello store usa ancora l’immagine dei temi 1.1.5, con Giardino meccanico e Teatro jazz tascabile."
   },
   "ja": {
-    "title": "からくりの庭とポケットジャズ劇場",
-    "body": "App Storeの公開バージョンは1.1.5です。からくりの庭とポケットジャズ劇場を、購入前にプレビューできる個別の買い切りとして追加しました。サブスクリプションはありません。購入、復元、キャンセルの処理、13言語の文言、画面レイアウトを調整しています。iPadでは、システムがそのサイズを提供する場合に横向きの特大ホーム画面ウィジェットを使えます。基本ツールと4つの基本デザインは無料です。Apple版の有料テーマは12種類で、素材はアプリに含まれます。利用状況の分析や音声のアップロードは行いません。Google Playの公開版もAndroid／Wear OS 1.1.5で、この2つの買い切りテーマを含み、購入はApp Storeと別です。特大縦型ウィジェットはiOS 27以降でシステムが提供する場合に使えます。",
-    "description": "GuitarTool：App Store 1.1.5。無料のオフラインチューナー、メトロノーム、コード。からくりの庭とポケットジャズ劇場は買い切りです。Google Playの公開版もAndroid／Wear OS 1.1.5。広告と利用状況分析はありません。",
-    "screenshotCaption": "1.1.5のApp Store用テーマ画像です。からくりの庭とポケットジャズ劇場が含まれます。"
+    "title": "ロック画面のメトロノームと時計のコンプリケーション",
+    "body": "App Storeの公開バージョンは1.1.6です。2026年12月14日0:56（中国時間）からダウンロードできます。ロック画面に円形、矩形、1行のメトロノームを置けます。現在のテンポを表示し、タップするとメトロノームが開きます。Apple Watchの文字盤には、テンポと拍子を示すコンプリケーションを追加できます。表示するのは端末上の既存の設定で、音声はアップロードせず、利用状況の分析も行いません。1.1.5と同じ12種類の買い切りテーマのままで、サブスクリプションはありません。Google Playの公開版は引き続きAndroid／Wear OS 1.1.5です。横の画像は1.1.5のストア用テーマ画像のままで、1.1.6では差し替えていません。特大縦型ウィジェットは引き続き iOS 27 以降でシステムが提供する場合に使えます。",
+    "description": "GuitarTool：App Store 1.1.6。ロック画面のメトロノームとApple Watchのコンプリケーション。無料のオフラインチューナー、メトロノーム、コード。Google Playの公開版は引き続きAndroid／Wear OS 1.1.5。広告と利用状況分析はありません。",
+    "screenshotCaption": "ストアのプレビューは1.1.5のテーマ画像のままです。からくりの庭とポケットジャズ劇場が含まれます。"
   },
   "ko": {
-    "title": "기계 정원과 포켓 재즈 극장",
-    "body": "App Store 공개 버전은 1.1.5입니다. 기계 정원과 포켓 재즈 극장을 미리 본 뒤 각각 한 번만 구매할 수 있으며, 구독은 없습니다. 구매, 복원, 취소 처리와 13개 언어의 문구, 화면 레이아웃을 다듬었습니다. iPad는 시스템이 해당 크기를 제공할 때 가로 초대형 홈 화면 위젯을 쓸 수 있습니다. 핵심 도구와 기본 외관 4종은 무료이고, Apple에서는 유료 테마 12종이 앱에 포함됩니다. 사용 분석이나 오디오 업로드는 하지 않습니다. Google Play 공개 버전도 Android와 Wear OS 1.1.5이며 이 두 일회 구매 테마를 포함하고, 구매는 App Store와 별개입니다. 초대형 세로 위젯은 iOS 27 이상에서 시스템이 제공할 때 사용할 수 있습니다.",
-    "description": "GuitarTool: App Store 1.1.5. 무료 오프라인 튜너, 메트로놈, 코드. 기계 정원과 포켓 재즈 극장은 일회 구매입니다. Google Play 공개 버전도 Android와 Wear OS 1.1.5입니다. 광고와 사용 분석은 없습니다.",
-    "screenshotCaption": "1.1.5 App Store 테마 이미지입니다. 기계 정원과 포켓 재즈 극장이 들어 있습니다."
+    "title": "잠금 화면 메트로놈과 시계 컴플리케이션",
+    "body": "App Store 공개 버전은 1.1.6이며, 2026년 12월 14일 00:56(중국 시간)부터 받을 수 있습니다. 잠금 화면에 원형, 직사각형 또는 한 줄 메트로놈을 둘 수 있고, 현재 템포를 보여 주며 누르면 메트로놈이 열립니다. Apple Watch 워치 페이스에는 템포와 박자를 보여주는 컴플리케이션을 추가할 수 있습니다. 표시 값은 기기에 이미 있는 설정이며, 오디오를 올리지 않고 사용 분석도 하지 않습니다. 1.1.5와 같은 일회 구매 테마 12종이 유지되고 구독은 없습니다. Google Play 공개 버전은 계속 Android와 Wear OS 1.1.5입니다. 옆 그림은 1.1.5 스토어 테마 이미지이며 1.1.6에서 바꾸지 않았습니다. 초대형 세로 위젯은 계속 iOS 27 이상에서 시스템이 제공할 때 사용할 수 있습니다.",
+    "description": "GuitarTool: App Store 1.1.6. 잠금 화면 메트로놈과 Apple Watch 컴플리케이션. 무료 오프라인 튜너, 메트로놈, 코드. Google Play 공개 버전은 계속 Android와 Wear OS 1.1.5입니다. 광고와 사용 분석은 없습니다.",
+    "screenshotCaption": "스토어 미리보기는 1.1.5 테마 이미지입니다. 기계 정원과 포켓 재즈 극장이 들어 있습니다."
   },
   "ru": {
-    "title": "Механический сад и Карманный джазовый театр",
-    "body": "Публичная версия в App Store — 1.1.5. Добавлены Механический сад и Карманный джазовый театр: их можно посмотреть заранее и купить отдельно один раз, без подписки. Улучшены покупка, восстановление и отмена, тексты на 13 языках и макеты. На iPad может быть очень большой горизонтальный виджет, если система предлагает этот размер. Инструменты и четыре базовых оформления бесплатны; в Apple двенадцать платных тем с ресурсами в приложении. Аналитика использования отключена, звук не отправляется. В Google Play тоже Android и Wear OS 1.1.5, включая эти две разовые темы; покупки отдельно. Большой вертикальный виджет доступен на iOS 27+, если его предлагает система.",
-    "description": "GuitarTool: App Store 1.1.5, бесплатные офлайн-тюнер, метроном и аккорды. Механический сад и Карманный джазовый театр покупаются один раз. В Google Play тоже Android и Wear OS 1.1.5. Без рекламы и аналитики.",
-    "screenshotCaption": "Изображение тем App Store 1.1.5. На нём есть Механический сад и Карманный джазовый театр."
+    "title": "Метроном на экране блокировки и усложнения часов",
+    "body": "Публичная версия в App Store — 1.1.6, доступна с 14 декабря 2026 года, 00:56 по китайскому времени. На экран блокировки можно добавить круглый, прямоугольный или строчный метроном: он показывает текущий темп, а нажатие открывает метроном. На циферблат Apple Watch можно добавить усложнения с темпом и размером. Это уже сохранённые на устройстве настройки: звук не отправляется, аналитика выключена. Двенадцать разовых тем из 1.1.5 остаются, подписки нет. В Google Play по-прежнему Android и Wear OS 1.1.5. Рядом по-прежнему изображение тем из карточки 1.1.5; версия 1.1.6 его не заменяла. Большой вертикальный виджет по-прежнему доступен на iOS 27+, если его предлагает система.",
+    "description": "GuitarTool: App Store 1.1.6, метроном на экране блокировки и усложнения Apple Watch. Бесплатные офлайн-тюнер, метроном и аккорды. В Google Play по-прежнему Android и Wear OS 1.1.5. Без рекламы и аналитики.",
+    "screenshotCaption": "Превью магазина по-прежнему использует изображение тем 1.1.5. На нём есть Механический сад и Карманный джазовый театр."
   },
   "tr": {
-    "title": "Mekanik Bahçe ve Cep Caz Tiyatrosu",
-    "body": "App Store’daki herkese açık sürüm 1.1.5’tir. Mekanik Bahçe ve Cep Caz Tiyatrosu önizlenebilir ve ayrı tek seferlik satın alımlardır; abonelik yoktur. Satın alma, geri yükleme ve iptal işlemleri, 13 dildeki metinler ve düzenler iyileştirildi. iPad, sistem bu boyutu sunduğunda yatay çok büyük bir ana ekran widget’ı kullanabilir. Temel araçlar ve dört görünüm ücretsizdir; Apple tarafında on iki ücretli tema uygulamaya dahildir. Kullanım analizi veya ses yükleme yoktur. Google Play de Android ve Wear OS 1.1.5’i sunar; bu iki tema tek seferliktir ve satın almalar ayrıdır. Çok büyük dikey widget, sistem sunduğunda iOS 27+ gerektirir.",
-    "description": "GuitarTool: App Store 1.1.5, ücretsiz çevrimdışı akort, metronom ve akorlar. Mekanik Bahçe ve Cep Caz Tiyatrosu tek seferlik satın alımdır. Google Play’de de Android ve Wear OS 1.1.5 vardır. Reklam ve kullanım analizi yok.",
-    "screenshotCaption": "1.1.5 App Store tema görseli. Mekanik Bahçe ve Cep Caz Tiyatrosu bu görselde yer alır."
+    "title": "Kilit Ekranı metronomu ve saat komplikasyonları",
+    "body": "App Store’daki herkese açık sürüm 1.1.6’dır ve 14 Aralık 2026 saat 00:56 Çin saati itibarıyla indirilebilir. Kilit Ekranı yuvarlak, dikdörtgen veya tek satırlık bir metronom gösterebilir; geçerli tempoyu yazar, dokununca metronomu açar. Apple Watch kadranına tempo ve ölçü gösteren komplikasyonlar eklenebilir. Bunlar aygıtta duran ayarlardır: ses yüklenmez, kullanım analizi kapalıdır. 1.1.5’teki on iki tek seferlik tema aynıdır, abonelik yoktur. Google Play hâlâ Android ve Wear OS 1.1.5’i sunar. Yandaki görsel hâlâ 1.1.5 mağaza temasıdır; 1.1.6 bunu değiştirmedi. Çok büyük dikey widget hâlâ sistem sunduğunda iOS 27+ gerektirir.",
+    "description": "GuitarTool: App Store 1.1.6, Kilit Ekranı metronomu ve Apple Watch komplikasyonları. Ücretsiz çevrimdışı akort, metronom ve akorlar. Google Play’de hâlâ Android ve Wear OS 1.1.5 vardır. Reklam ve kullanım analizi yok.",
+    "screenshotCaption": "Mağaza önizlemesi hâlâ 1.1.5 tema görselidir. Mekanik Bahçe ve Cep Caz Tiyatrosu bu görselde yer alır."
   },
   "ar": {
-    "title": "الحديقة الميكانيكية ومسرح الجاز الصغير",
-    "body": "الإصدار العام على App Store هو 1.1.5. أُضيفت الحديقة الميكانيكية ومسرح الجاز الصغير، ويمكن معاينتهما ثم شراء كل منهما مرة واحدة دون اشتراك. تحسّنت معالجة الشراء والاستعادة والإلغاء، ونصوص 13 لغة، وتخطيطات الشاشات. يمكن لـ iPad عرض أداة أفقية كبيرة جدًا عندما يتيح النظام هذا الحجم. تبقى الأدوات وأربعة مظاهر أساسية مجانية؛ ويضم إصدار Apple اثني عشر مظهرًا مدفوعًا بموارد مضمّنة. لا تحليلات استخدام ولا رفع للصوت. يعرض Google Play أيضًا Android وWear OS 1.1.5، ويضم هذين المظهرين كشراء لمرة واحدة، والمشتريات منفصلة. الأداة الرأسية الكبيرة تتطلب iOS 27+ عندما يتيحها النظام.",
-    "description": "GuitarTool: الإصدار 1.1.5 على App Store، موالف وميترونوم وأوتار مجانية دون اتصال. الحديقة الميكانيكية ومسرح الجاز الصغير مشتريات لمرة واحدة. يعرض Google Play أيضًا إصدار Android وWear OS 1.1.5. بلا إعلانات أو تحليلات.",
-    "screenshotCaption": "صورة مظاهر من App Store 1.1.5. تظهر فيها الحديقة الميكانيكية ومسرح الجاز الصغير."
+    "title": "ميترونوم على شاشة القفل وتعقيدات الساعة",
+    "body": "الإصدار العام على App Store هو 1.1.6، ومتاح منذ 14 ديسمبر 2026 الساعة 00:56 بتوقيت الصين. يمكن لشاشة القفل عرض ميترونوم دائري أو مستطيل أو في سطر واحد يُظهر السرعة الحالية، والضغط عليه يفتح الميترونوم. يمكن لواجهة Apple Watch إضافة تعقيدات تعرض السرعة والميزان. هذه القيم محفوظة على الجهاز: لا يُرفع الصوت ولا تُفعَّل تحليلات الاستخدام. تبقى مظاهر الشراء لمرة واحدة الاثنا عشر من 1.1.5، دون اشتراك. ما زال Google Play يعرض Android وWear OS 1.1.5. الصورة المجاورة ما زالت صورة مظاهر متجر 1.1.5، ولم تستبدلها 1.1.6. الأداة الرأسية الكبيرة ما زالت تتطلب iOS 27+ عندما يتيحها النظام.",
+    "description": "GuitarTool: الإصدار 1.1.6 على App Store، مع ميترونوم شاشة القفل وتعقيدات Apple Watch. موالف وميترونوم وأوتار مجانية دون اتصال. ما زال Google Play يعرض Android وWear OS 1.1.5. بلا إعلانات أو تحليلات.",
+    "screenshotCaption": "معاينة المتجر ما زالت تستخدم صورة مظاهر 1.1.5. تظهر فيها الحديقة الميكانيكية ومسرح الجاز الصغير."
   }
 };
 

@@ -21,15 +21,16 @@ for (const url of urls) {
   for (const match of schemas) {
     const value = JSON.parse(match[1]);
     for (const item of Array.isArray(value) ? value : [value]) {
-      if (item['@type'] === 'SoftwareApplication' && item.softwareVersion) assert.equal(item.softwareVersion, '1.1.5', url);
+      if (item['@type'] === 'SoftwareApplication' && item.softwareVersion) assert.equal(item.softwareVersion, '1.1.6', url);
     }
   }
 }
 for (const locale of locales) {
   const html = await readFile(path.join(root, locale, 'index.html'), 'utf8');
-  assert.ok(/<meta name="description" content="[^"]*1\.1\.5/.test(html), `Stale release description: ${locale}`);
+  assert.ok(/<meta name="description" content="[^"]*1\.1\.6/.test(html), `Stale release description: ${locale}`);
   assert.ok(html.includes('iOS 27'), `Missing widget system limit: ${locale}`);
-  assert.ok(html.includes('1.1.5'), `Missing release: ${locale}`);
+  assert.ok(html.includes('1.1.6'), `Missing current release: ${locale}`);
+  assert.ok(html.includes('1.1.5'), `Missing Play or previous release: ${locale}`);
   assert.ok(html.includes(`/release-1.1.5/${locale || 'zh'}-themes.webp`), `Missing localized screenshot: ${locale}`);
   assert.equal([...html.matchAll(/<link rel="alternate" hrefLang=/g)].length, 14, `Expected 13 languages + x-default: ${locale}`);
 }
@@ -46,21 +47,25 @@ for (const prefix of ['', '/en']) {
 }
 for (const prefix of ['', '/en']) {
   const support = await readFile(path.join(root, prefix, 'support', 'index.html'), 'utf8');
-  assert.ok(support.includes('1.1.5') && support.includes('Google Play') && support.includes('iOS 27') && support.includes('voice-counting-metronome') && support.includes('metronome-bpm-widget'), `Incomplete support: ${prefix}`);
+  assert.ok(support.includes('1.1.6') && support.includes('Google Play') && support.includes('1.1.5') && support.includes('iOS 27') && support.includes('voice-counting-metronome') && support.includes('metronome-bpm-widget'), `Incomplete support: ${prefix}`);
+  assert.ok(support.includes(prefix ? 'Lock Screen' : '锁屏'), `Missing Lock Screen help: ${prefix}`);
 }
 const imageMap = await readFile(path.join(root, 'image-sitemap.xml'), 'utf8');
 const images = [...imageMap.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)].map(m => m[1]);
 for (const url of images) await access(path.join(root, url.slice(base.length)));
 assert.ok(images.some(url => url.includes('jade-resonance')), 'Missing Jade image');
 for (const prefix of ['', '/en']) {
-  for (const slug of ['guitartool-1-1-5', 'guitartool-1-1-4', 'themes-and-purchases']) {
+  for (const slug of ['guitartool-1-1-6', 'guitartool-1-1-5', 'guitartool-1-1-4', 'themes-and-purchases']) {
     const url = `${base}${prefix}/guides/${slug}/`;
     assert.ok(urls.includes(url), `Missing release guide: ${url}`);
     const html = await readFile(path.join(root, prefix, 'guides', slug, 'index.html'), 'utf8');
     assert.ok(html.includes('FAQPage') && html.includes('BreadcrumbList'), url);
     if (slug === 'guitartool-1-1-4') assert.ok(html.includes('2026-10-26'), url);
-    else {
-      assert.ok(html.includes('2026-11-18'), url);
+    else if (slug === 'guitartool-1-1-6') {
+      assert.ok(html.includes('2026-12-14'), url);
+      assert.ok(html.includes(prefix ? 'Lock Screen' : '锁屏'), `Missing Lock Screen notes: ${url}`);
+    } else {
+      assert.ok(html.includes('2026-12-14'), url);
       assert.ok(html.includes(prefix ? 'Kinetic Garden' : '机械花园'), `Missing current theme: ${url}`);
     }
     assert.ok(!html.includes('ppid='), `Release/purchase guide must use main product listing: ${url}`);
@@ -71,4 +76,6 @@ for (const prefix of ['', '/en']) {
   const support = await readFile(path.join(root, prefix, 'support', 'index.html'), 'utf8');
   assert.ok(support.includes('themes-and-purchases') && support.includes('Android') && support.includes('PostHog'), 'Incomplete support scope');
 }
-console.log(`Release SEO audit passed: ${urls.length} canonical pages, 13 localized release pages, 14 release guides, ${images.length} image entries.`);
+const llms = await readFile(path.join(root, 'llms.txt'), 'utf8');
+assert.ok(llms.includes('App Store version: 1.1.6') && llms.includes('Google Play version: Android and Wear OS 1.1.5'), 'llms.txt is missing the checked store versions');
+console.log(`Release SEO audit passed: ${urls.length} canonical pages, 13 localized release pages, 16 release guides, ${images.length} image entries.`);

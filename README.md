@@ -13,9 +13,9 @@ Tune your instrument, set a beat, find the exact chord shape, then play. GuitarT
 - **Share the exact chord:** 19,244 guitar and ukulele fingerings, multiple voicings, audio previews and chord cards that can be saved or sent as ordinary images.
 - **Keep practice close:** adaptive iPhone/iPad layouts, Apple Watch tuning and audible beats, interactive widgets and 13 languages.
 
-The public App Store version is **1.1.5**. On 18 November 2026, Apple’s public lookup returned 1.1.5 for the US and China storefronts, with `currentVersionReleaseDate` 16 November 2026 at 05:14:11 UTC. It adds Kinetic Garden and Pocket Jazz Theater as separate one-time theme purchases, improves purchase, restore and cancellation handling, and adds an extra-large landscape iPad widget when the system offers that size. Core tools and four basic looks stay free. There is no subscription. Usage analytics stays disabled.
+The public App Store version is **1.1.6**. On 14 December 2026, Apple’s public lookup returned 1.1.6 for the US and China storefronts, with `currentVersionReleaseDate` 13 December 2026 at 16:56:10 UTC. The lookup does not include a build number. Version 1.1.6 adds a Lock Screen metronome and Apple Watch face complications that show tempo and time signature. The twelve one-time themes from 1.1.5 remain, including Kinetic Garden and Pocket Jazz Theater. Core tools and four basic looks stay free. There is no subscription. Usage analytics stays disabled. The store preview images were not replaced.
 
-[1.1.5 release and download notes](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/guitartool-1-1-5/) · [Theme and purchase help](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/themes-and-purchases/)
+[1.1.6 release and download notes](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/guitartool-1-1-6/) · [Theme and purchase help](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/themes-and-purchases/)
 
 Requires iOS/iPadOS 17+; the Watch companion requires watchOS 10+. Chinese voice counting is for iPhone/iPad only. The extra-large portrait widget requires iOS 27+ and system availability. The [public Google Play listing](https://play.google.com/store/apps/details?id=com.guitar123.toolbox) now has Android and Wear OS **1.1.5**, published on 27 November 2026 and checked in production tracks on 29 November 2026. Availability depends on the local store and device. App Store and Google Play theme purchases are separate.
 [Voice-counting guide](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/voice-counting-metronome/) · [BPM and widget guide](https://weizhichao1027-collab.github.io/guitartool-website/en/guides/metronome-bpm-widget/)
@@ -32,7 +32,7 @@ Teachers can [send a specific chord shape to a student](https://weizhichao1027-c
 
 ## 中文介绍
 
-GuitarTool（吉他工具）的 App Store 公开版本是 1.1.5，新增机械花园和口袋爵士剧场，各自一次性购买，没有订阅。核心调音、节拍和和弦工具免费离线，使用分析保持关闭。Google Play 公开版本也是 Android 与 Wear OS 1.1.5。
+GuitarTool（吉他工具）的 App Store 公开版本是 1.1.6，增加锁屏节拍器和 Apple Watch 表盘复杂功能。十二套一次性主题与 1.1.5 相同，没有订阅。核心调音、节拍和和弦工具免费离线，使用分析保持关闭。Google Play 公开版本仍是 Android 与 Wear OS 1.1.5。
 
 [观看 B 站介绍](https://www.bilibili.com/video/BV1bY4d6GEkw/) · [中文支持](https://weizhichao1027-collab.github.io/guitartool-website/support/) · [English support](https://weizhichao1027-collab.github.io/guitartool-website/en/support/) · [Privacy policy](https://weizhichao1027-collab.github.io/GuitarTool-Privacy/)
 

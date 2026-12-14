@@ -53,14 +53,14 @@ const features = [
 ] as const;
 
 const faqs = [
-  ["GuitarTool 现在在哪里下载，版本是什么？", "GuitarTool 是给吉他和尤克里里练习者使用的调音器、节拍器与和弦库。2026 年 11 月 18 日核对：App Store 美国区和中国区公开查询都返回 1.1.5，可在 iPhone、iPad 和 Apple Watch 下载；Google Play 正式版已于 2026 年 11 月 27 日发布 Android 与 Wear OS 1.1.5。核心工具免费、可离线使用，没有广告、账户或订阅。"],
-  ["1.1.5 更新了什么？", "App Store 的 1.1.5 新增机械花园和口袋爵士剧场，两套外观可先预览，再分别一次性购买。购买、恢复购买和取消的处理有改进。13 种语言的文字和不同屏幕布局经过调整。系统和设备提供该尺寸时，可添加 iPad 横向超大号主屏幕小组件。使用分析仍然关闭。"],
+  ["GuitarTool 现在在哪里下载，版本是什么？", "GuitarTool 是给吉他和尤克里里练习者使用的调音器、节拍器与和弦库。2026 年 12 月 14 日核对：App Store 美国区和中国区公开查询都返回 1.1.6，发布时间是 2026-12-13T16:56:10Z，可在 iPhone、iPad 和 Apple Watch 下载。公开查询不提供 Build 号。Google Play 公开版本仍是 2026 年 11 月 27 日发布的 Android 与 Wear OS 1.1.5。核心工具免费、可离线使用，没有广告、账户或订阅。"],
+  ["1.1.6 更新了什么？", "App Store 的 1.1.6 可以在锁屏添加圆形、矩形或单行节拍器，显示当前速度，点按打开节拍器。Apple Watch 表盘可以添加复杂功能，显示速度和拍号。主题仍是 1.1.5 的十二套一次性购买，包括机械花园和口袋爵士剧场。使用分析仍然关闭。商店预览图没有更换。"],
   ["人声数拍需要麦克风或联网吗？", "不需要。人声素材随 App 内置，所有界面语言均播放中文数拍，每小节重新从一开始，细分仍用轻点击。该音色在 iPhone、iPad 原生 App 提供，Watch 与网页节拍器没有人声音色。"],
-  ["需要联网、注册账号或订阅吗？", "调音、节拍器、和弦库以及四款基础主题可离线使用，无需注册账号，也没有订阅。App Store 1.1.5 的十二套完整主题素材已内置，购买解锁后可离线使用；购买或恢复购买可能需要联网。价格以商店当时显示为准。"],
-  ["付费主题如何购买？Google Play 也有机械花园吗？", "在 App Store 1.1.5 中，十二套完整主题分别一次性购买，包括机械花园和口袋爵士剧场。素材已内置，无需连接主题后端。Google Play 公开的 1.1.5 同样有这十二套一次性主题，包括机械花园和口袋爵士剧场。两个商店的购买分开管理。四款基础主题保持免费。"],
+  ["需要联网、注册账号或订阅吗？", "调音、节拍器、和弦库以及四款基础主题可离线使用，无需注册账号，也没有订阅。App Store 1.1.6 的十二套完整主题素材已内置，购买解锁后可离线使用；购买或恢复购买可能需要联网。价格以商店当时显示为准。"],
+  ["付费主题如何购买？Google Play 也有机械花园吗？", "在 App Store 1.1.6 中，十二套完整主题仍分别一次性购买，包括机械花园和口袋爵士剧场。素材已内置，无需连接主题后端。Google Play 公开的 1.1.5 同样有这十二套一次性主题。两个商店的购买分开管理。四款基础主题保持免费。"],
   ["调音器会保存我的声音吗？", "不会。麦克风音频只用于设备端实时音高检测，不会保存为文件，也不会上传到任何服务器。"],
   ["Apple Watch 可以调音吗？", "可以。1.1.1 的 Watch 调音器支持吉他、尤克里里、贝斯和半音阶模式。点按开始才会使用手表麦克风；停止、切页或离开 App 即结束，音频仅在手表本地处理。"],
-  ["支持哪些设备？", "App Store 版支持 iPhone、iPad 和 Apple Watch，以及小、中、大号主屏幕小组件。iOS 27+ 在系统允许时提供超大竖排小组件；1.1.5 另在系统和设备提供该尺寸时提供 iPad 横向超大号小组件。Google Play 公开提供 Android 与 Wear OS 1.1.5。Watch 节拍器使用获准的后台音频路由时可落腕继续播放，前台扬声器回退模式在界面非活跃时停止。"],
+  ["支持哪些设备？", "App Store 1.1.6 支持 iPhone、iPad 和 Apple Watch，以及小、中、大号主屏幕小组件。1.1.6 另有锁屏圆形、矩形和单行节拍器，以及显示速度和拍号的手表表盘复杂功能。iOS 27+ 在系统允许时提供超大竖排小组件；1.1.5 起在系统和设备提供该尺寸时提供 iPad 横向超大号小组件。Google Play 公开提供 Android 与 Wear OS 1.1.5。Watch 节拍器使用获准的后台音频路由时可落腕继续播放，前台扬声器回退模式在界面非活跃时停止。"],
   ["支持尤克里里吗？", "支持。调音器提供 GCEA 模式，和弦库也包含完整的尤克里里和弦名称与多种指法。"],
   ["可以把和弦指法发给老师或朋友吗？", "可以。先预览当前指法卡片，再保存到相册或通过系统分享发送；图片不会强制附带下载链接。"],
   ["后置闪光灯节拍会拍照吗？", "不会。它只在兼容 iPhone 上用后置闪光灯提示全部主拍或仅重音，不采集画面；停止、离开页面或进入后台时会自动关闭。"],
@@ -70,7 +70,7 @@ export default function Home() {
   return (
     <main lang="zh-CN">
       <JsonLd data={[
-        { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "GuitarTool", softwareVersion: RELEASE_VERSION, dateModified: RELEASE_UPDATED, description: "给吉他和尤克里里练习者使用的调音器、节拍器与和弦库。App Store 公开版本 1.1.5；Google Play 公开版本为 Android 与 Wear OS 1.1.5。核心工具免费、离线，无广告、账户或订阅。", url: absoluteUrl("/"), downloadUrl: appStoreUrl, installUrl: [appStoreUrl, GOOGLE_PLAY_URL], applicationCategory: "MusicApplication", operatingSystem: "iOS 17+, iPadOS 17+, watchOS 10+, Android, Wear OS", inLanguage: supportedLanguageCodes, offers: { "@type": "Offer", price: "0", priceCurrency: "CNY" }, additionalProperty: [{ "@type": "PropertyValue", name: "App Store version", value: "1.1.5" }, { "@type": "PropertyValue", name: "Google Play version", value: "1.1.5" }], featureList: ["实时弦乐调音器与三秒读数保留", "Apple Watch 吉他、尤克里里、贝斯及半音阶调音器", "20–500 BPM 节拍器与离线中文人声数拍、当前 BPM 试听", "iOS 27+ 系统支持时可用超大竖排小组件", "1.1.5 在系统和设备提供时可用 iPad 横向超大号小组件", "静音小节与最多六段速度训练，随预设保存", "后置闪光灯节拍：全部主拍或仅重音、三档强度", "19,244 个吉他与尤克里里指法", "和弦卡片预览、保存与分享", "Apple Watch 节拍器：获准后台音频路由时落腕继续；前台回退非活跃即停止", "大号主屏幕小组件细分节奏与 Swing", "App Store 与 Google Play 各有十二套独立一次性购买的完整视觉主题，含机械花园与口袋爵士剧场"] },
+        { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "GuitarTool", softwareVersion: RELEASE_VERSION, dateModified: RELEASE_UPDATED, description: "给吉他和尤克里里练习者使用的调音器、节拍器与和弦库。App Store 公开版本 1.1.6；Google Play 公开版本仍为 Android 与 Wear OS 1.1.5。核心工具免费、离线，无广告、账户或订阅。", url: absoluteUrl("/"), downloadUrl: appStoreUrl, installUrl: [appStoreUrl, GOOGLE_PLAY_URL], applicationCategory: "MusicApplication", operatingSystem: "iOS 17+, iPadOS 17+, watchOS 10+, Android, Wear OS", inLanguage: supportedLanguageCodes, offers: { "@type": "Offer", price: "0", priceCurrency: "CNY" }, additionalProperty: [{ "@type": "PropertyValue", name: "App Store version", value: RELEASE_VERSION }, { "@type": "PropertyValue", name: "Google Play version", value: "1.1.5" }], featureList: ["实时弦乐调音器与三秒读数保留", "Apple Watch 吉他、尤克里里、贝斯及半音阶调音器", "20–500 BPM 节拍器与离线中文人声数拍、当前 BPM 试听", "iOS 27+ 系统支持时可用超大竖排小组件", "1.1.6 锁屏节拍器：圆形、矩形或单行，点按打开节拍器", "1.1.6 Apple Watch 表盘复杂功能显示速度和拍号", "1.1.5 起在系统和设备提供时可用 iPad 横向超大号小组件", "静音小节与最多六段速度训练，随预设保存", "后置闪光灯节拍：全部主拍或仅重音、三档强度", "19,244 个吉他与尤克里里指法", "和弦卡片预览、保存与分享", "Apple Watch 节拍器：获准后台音频路由时落腕继续；前台回退非活跃即停止", "大号主屏幕小组件细分节奏与 Swing", "App Store 与 Google Play 各有十二套独立一次性购买的完整视觉主题，含机械花园与口袋爵士剧场"] },
         { "@context": "https://schema.org", "@type": "WebSite", name: "GuitarTool", url: absoluteUrl("/"), inLanguage: supportedLanguageCodes, description: "GuitarTool 官网：说明这款吉他与尤克里里练习工具的下载位置、免费功能、一次性主题和隐私政策。", publisher: { "@type": "Organization", name: "Shanghai Qishan Cultural Communication Co., Ltd.", email: "weizhichao1027@gmail.com" } },
         { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
         { "@context": "https://schema.org", "@type": "VideoObject", name: "GuitarTool 中文完整介绍（横屏）", description: "36 秒介绍 GuitarTool 调音器、节拍器、和弦卡片、小组件与多设备体验。", thumbnailUrl: absoluteUrl("/og.png"), uploadDate: "2026-08-28", duration: "PT36S", contentUrl: absoluteUrl("/media-kit/video/GuitarTool-Full-Intro-zh-Hans-854x480.mp4") },
@@ -98,7 +98,7 @@ export default function Home() {
           <p className="eyebrow"><span /> 为每一次认真练习而做</p>
           <h1>练琴时，<br /><em>只留下专注。</em></h1>
           <p className="heroLead">
-            GuitarTool（吉他工具）是给吉他和尤克里里练习者使用的调音器、节拍器与和弦库。App Store 公开版本是 1.1.5；Google Play 公开版本也是 Android 与 Wear OS 1.1.5。核心工具免费、可离线使用，没有广告、账户或订阅。
+            GuitarTool（吉他工具）是给吉他和尤克里里练习者使用的调音器、节拍器与和弦库。App Store 公开版本是 1.1.6，增加锁屏节拍器和 Apple Watch 表盘复杂功能。Google Play 公开版本仍是 Android 与 Wear OS 1.1.5。核心工具免费、可离线使用，没有广告、账户或订阅。
           </p>
           <div className="heroActions">
             <a className="primaryButton" href={appStoreUrl}>App Store 免费下载 <span>↗</span></a>
@@ -133,11 +133,11 @@ export default function Home() {
 
       <section className="releaseWatch shell sectionPad" aria-labelledby="release114-heading">
         <div>
-          <p className="eyebrow"><span /> App Store 1.1.5 现已上架 · 2026 年 11 月 16 日</p>
-          <h2 id="release114-heading">下一首，<br />换个场景练。</h2>
-          <p>机械花园和口袋爵士剧场可以先预览，再分别一次性购买。四款基础外观和核心工具依然免费，没有订阅。旁边是 1.1.5 的商店主题图，十二套主题都在里面。</p>
-          <p>1.1.5 同时改进购买、恢复购买和取消的处理，并调整 13 种语言与不同屏幕的布局。使用分析保持关闭，练习音频留在本机。Google Play 公开版本也是 1.1.5。</p>
-          <Link className="textCta" href="/guides/guitartool-1-1-5/">查看 1.1.5 更新与设备支持 →</Link>
+          <p className="eyebrow"><span /> App Store 1.1.6 现已上架 · 2026 年 12 月 14 日 00:56</p>
+          <h2 id="release114-heading">锁屏上看速度，<br />表盘上也看得到。</h2>
+          <p>1.1.6 可以在锁屏放置圆形、矩形或单行节拍器，显示当前速度，点按打开节拍器。Apple Watch 表盘可以添加复杂功能，显示速度和拍号。十二套主题仍是一次性购买，四款基础外观和核心工具免费，没有订阅。</p>
+          <p>旁边仍是 1.1.5 的商店主题图。这一版没有更换预览图，图里没有锁屏和表盘。使用分析保持关闭，练习音频留在本机。Google Play 公开版本仍是 1.1.5。</p>
+          <Link className="textCta" href="/guides/guitartool-1-1-6/">查看 1.1.6 更新与下载说明 →</Link>
         </div>
         <Image src={assetPath("/release-1.1.5/zh-themes.webp")} alt="GuitarTool 1.1.5 中文主题商店预览，包含机械花园和口袋爵士剧场" width={660} height={1434} sizes="(max-width: 700px) 85vw, 416px" />
       </section>
@@ -235,9 +235,9 @@ export default function Home() {
         <div className="extraGrid">
           <article className="extraCard themeCard">
             <div className="extraText">
-              <p className="cardLabel">主题展厅 · App Store 1.1.5</p>
+              <p className="cardLabel">主题展厅 · 十二套一次性主题</p>
               <h3>十二套一次性主题。<br />新的两套是花园和爵士。</h3>
-              <p>App Store 1.1.5 在原有十套之外加入机械花园和口袋爵士剧场。每套分别购买，只改变外观。主题会联动调音器、节拍器、和弦库与分享卡；解锁后无需另行下载素材，可离线使用。四款基础主题继续免费。Google Play 公开的 1.1.5 同样是这十二套。</p>
+              <p>App Store 1.1.6 仍包含 1.1.5 加入的机械花园和口袋爵士剧场，连同此前的主题一共十二套。每套分别购买，只改变外观。主题会联动调音器、节拍器、和弦库与分享卡；解锁后无需另行下载素材，可离线使用。四款基础主题继续免费。Google Play 公开的 1.1.5 同样是这十二套。</p>
               <div className="swatches" aria-label="四款免费基础主题；App Store 另有十二套一次性付费主题">
                 <span className="day" /><span className="night" /><span className="pine" /><span className="graphite" />
                 <b>12 THEMES</b>
@@ -249,14 +249,14 @@ export default function Home() {
             <div className="extraText">
               <p className="cardLabel">主屏幕小组件</p>
               <h3>不用打开 App，<br />节拍就在主屏幕。</h3>
-              <p>三种尺寸均支持调速与播放暂停；中号、大号还支持拍号与 TAP 定速。1.1.1 的大号小组件还可直接切换单拍、八分、三连、十六分与 Swing。iOS 27+ 在系统提供时有超大竖排；1.1.5 在系统和设备提供该尺寸时增加 iPad 横向超大号。</p>
+              <p>三种尺寸均支持调速与播放暂停；中号、大号还支持拍号与 TAP 定速。1.1.1 的大号小组件还可直接切换单拍、八分、三连、十六分与 Swing。iOS 27+ 在系统提供时有超大竖排；1.1.5 在系统和设备提供该尺寸时增加 iPad 横向超大号。1.1.6 可以在锁屏放置圆形、矩形或单行，显示当前速度，点按打开节拍器。旁边这张图仍是主屏幕大号小组件，不是锁屏截图。</p>
             </div>
             <Image src={assetPath("/release-1.1.1/zh-large-widget.png")} alt="GuitarTool 1.1.1 大号节拍器小组件，显示单拍、八分、三连、十六分与 Swing 选项" width={1146} height={1262} sizes="(max-width: 700px) 86vw, 460px" />
           </article>
         </div>
         <div className="updatePromise">
-          <span>现已上架 · App Store 1.1.5</span>
-          <p><strong>机械花园，口袋爵士剧场。</strong> 两套新外观可先预览，再一次性购买。购买、恢复和取消更可靠，并有 iPad 横向超大号小组件（系统提供时）。<Link href="/guides/guitartool-1-1-5/">查看 1.1.5 更新与下载说明 →</Link></p>
+          <span>现已上架 · App Store 1.1.6</span>
+          <p><strong>锁屏节拍器，手表表盘复杂功能。</strong> 圆形、矩形或单行显示当前速度，点按打开节拍器；表盘显示速度和拍号。十二套主题仍是一次性购买。<Link href="/guides/guitartool-1-1-6/">查看 1.1.6 更新与下载说明 →</Link></p>
           <b aria-hidden="true">↗</b>
         </div>
       </section>
@@ -309,12 +309,12 @@ export default function Home() {
             <h2>你的练习声音，<br /><em>只留在你的设备上。</em></h2>
           </div>
           <div className="privacyCopy">
-            <p>GuitarTool 1.1.5 无需账户、没有广告、订阅或跨应用追踪。调音器音频只在设备上实时处理，不保存或上传。四款基础主题免费。App Store 的十二套付费主题素材内置，解锁后可离线使用。</p>
-            <p>1.1.5 继续停用使用分析，不提供分析开关，不初始化 PostHog，也不发送使用或诊断分析事件。历史测试版已上传的数据不会自动删除；相关申请方式与网站托管范围见完整隐私政策。隐私政策最后更新于 2026 年 11 月 18 日。</p>
+            <p>GuitarTool 1.1.6 无需账户、没有广告、订阅或跨应用追踪。调音器音频只在设备上实时处理，不保存或上传。锁屏和手表表盘只读取本机已有的速度或拍号。四款基础主题免费。App Store 的十二套付费主题素材内置，解锁后可离线使用。</p>
+            <p>1.1.6 继续停用使用分析，不提供分析开关，不初始化 PostHog，也不发送使用或诊断分析事件。历史测试版已上传的数据不会自动删除；相关申请方式与网站托管范围见完整隐私政策。隐私政策最后更新于 2026 年 12 月 14 日。</p>
             <ul>
               <li><b>01</b><span><strong>无需账户</strong>没有注册、登录或云端个人资料。</span></li>
               <li><b>02</b><span><strong>音频不上传</strong>不保存录音，不发送到开发者或第三方。</span></li>
-              <li><b>03</b><span><strong>无广告与追踪</strong>没有广告或跨 App 追踪；1.1.5 不采集使用分析。</span></li>
+              <li><b>03</b><span><strong>无广告与追踪</strong>没有广告或跨 App 追踪；1.1.6 不采集使用分析。</span></li>
             </ul>
             <a className="lightButton" href={privacyUrl}>阅读完整隐私政策 <span>↗</span></a>
           </div>

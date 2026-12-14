@@ -1,0 +1,33 @@
+# GuitarTool
+
+> GuitarTool is a practice app for guitar and ukulele. It includes a tuner, a metronome and chord libraries. Core tools are free, work offline and need no account, ads or subscription.
+
+GuitarTool is published by Shanghai Qishan Cultural Communication Co., Ltd. on the App Store. The Google Play developer name is Qishan Labs. Support email: weizhichao1027@gmail.com.
+
+## Current public versions
+
+- App Store version: 1.1.6. Checked on 14 December 2026 with Apple’s public lookup for Apple ID 6761914163. The United States and China both returned version 1.1.6. currentVersionReleaseDate is 2026-12-13T16:56:10Z (00:56:10 on 14 December 2026, China time). The lookup does not include a build number. Bundle ID: com.guitar123.toolbox. Display names: “GuitarTool: Tuner & Chords” in the United States and “吉他工具：调音器、节拍器与和弦库” in China. Price: free. Minimum iOS: 17.
+- App Store 1.1.6 release notes: a Lock Screen metronome in a circular, rectangular or inline layout shows the current tempo and opens the metronome when tapped. Apple Watch face complications show the tempo and time signature. On the watch, circular and inline show tempo; corner and rectangular also show the time signature. These read settings already stored on that device and do not upload audio.
+- Store preview images on the 1.1.6 listing were submitted with 1.1.5 and were not replaced. They show themes, practice tools and devices. They do not show the Lock Screen or the Watch face.
+- Google Play version: Android and Wear OS 1.1.5, package com.guitar123.toolbox. Production tracks checked on 29 November 2026 were phone 1.1.5 (6) and Wear OS 1.1.5 (1000004), published on 27 November 2026. A public listing fetch on 14 December 2026 still described Kinetic Garden and Pocket Jazz Theater in What’s new and did not mention the Lock Screen or Watch face. This site does not claim a Play version newer than 1.1.5.
+- App Store and Google Play purchases are separate. Twelve complete themes are separate one-time purchases, including Kinetic Garden (机械花园) and Pocket Jazz Theater (口袋爵士剧场). Four basic looks are free. There is no subscription.
+
+## Privacy
+
+- Usage analytics is disabled in the public 1.1.6 App Store release and in the public Google Play 1.1.5 release. The apps do not initialize PostHog and do not send usage or diagnostic analytics events.
+- Microphone audio is processed on the device for live tuning and is not saved or uploaded.
+- Lock Screen and Watch complication values stay on the device.
+- Privacy policy: https://weizhichao1027-collab.github.io/GuitarTool-Privacy/
+- Android and Wear OS policy: https://weizhichao1027-collab.github.io/GuitarTool-Privacy/android/
+
+## Pages
+
+- Chinese home: https://weizhichao1027-collab.github.io/guitartool-website/
+- English home: https://weizhichao1027-collab.github.io/guitartool-website/en/
+- 1.1.6 notes: https://weizhichao1027-collab.github.io/guitartool-website/en/guides/guitartool-1-1-6/
+- Support: https://weizhichao1027-collab.github.io/guitartool-website/en/support/
+- Press kit: https://weizhichao1027-collab.github.io/guitartool-website/press/
+- App Store: https://apps.apple.com/app/id6761914163
+- Google Play: https://play.google.com/store/apps/details?id=com.guitar123.toolbox
+
+This file states checked product facts. It does not claim download counts, ratings, rankings or reviews.

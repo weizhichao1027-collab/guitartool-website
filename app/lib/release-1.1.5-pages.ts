@@ -5,10 +5,10 @@ export const RELEASE_1_1_5_GUIDE_SLUGS = ["guitartool-1-1-5"] as const;
 export const zhRelease115Pages: LandingPage[] = [
   {
     slug: "guitartool-1-1-5",
-    title: "GuitarTool 1.1.5：已上架的更新、主题与设备支持",
-    description: "GuitarTool 的 App Store 公开版本是 1.1.5：机械花园与口袋爵士剧场可预览后一次性购买。Google Play 公开版本也是 Android 与 Wear OS 1.1.5。核心工具免费、离线，无订阅。",
-    eyebrow: "GUITARTOOL 1.1.5 · APP STORE",
-    lead: "GuitarTool 是给吉他和尤克里里练习者使用的调音器、节拍器与和弦库。App Store 公开版本是 1.1.5，可在 iPhone、iPad 和 Apple Watch 下载。Google Play 公开版本也是 Android 与 Wear OS 1.1.5。核心工具免费、可离线使用，没有广告、账户或订阅。",
+    title: "GuitarTool 1.1.5：机械花园、口袋爵士剧场与当时的更新",
+    description: "GuitarTool 1.1.5 于 2026 年 11 月 16 日上架，加入机械花园与口袋爵士剧场。当前 App Store 公开版本是 1.1.6。Google Play 公开版本仍是 Android 与 Wear OS 1.1.5。",
+    eyebrow: "GUITARTOOL 1.1.5 · 上一版 APP STORE",
+    lead: "本页记录 2026 年 11 月 16 日上架的 App Store 1.1.5。当前 App Store 公开版本是 1.1.6，见 1.1.6 更新说明。1.1.5 加入机械花园和口袋爵士剧场。Google Play 公开版本仍是 Android 与 Wear OS 1.1.5。核心工具免费、可离线使用，没有广告、账户或订阅。",
     proof: ["App Store 1.1.5", "Google Play 1.1.5", "无订阅"],
     showcase: {
       image: "/release-1.1.5/zh-themes.webp",
@@ -35,21 +35,21 @@ export const zhRelease115Pages: LandingPage[] = [
       },
     ],
     faq: [
-      ["现在哪个版本可以下载？", "2026 年 11 月 18 日，App Store 美国区和中国区公开查询返回 1.1.5。2026 年 11 月 29 日，Play 正式轨道显示 Android 与 Wear OS 1.1.5 已于 11 月 27 日发布。"],
+      ["现在哪个版本可以下载？", "2026 年 12 月 14 日，App Store 美国区和中国区公开查询返回 1.1.6。本页记录的 1.1.5 已于 2026 年 11 月 16 日上架。Google Play 公开版本仍是 11 月 27 日发布的 Android 与 Wear OS 1.1.5。"],
       ["机械花园需要订阅吗？", "不需要。机械花园和口袋爵士剧场都是单独的一次性购买，可以先预览。调音、节拍和和弦工具不因未购买主题而锁定。"],
       ["1.1.5 会上传练习音频或使用分析吗？", "不会。麦克风只用于设备上的实时调音，不保存或上传。1.1.5 不初始化 PostHog，也不发送使用或诊断分析事件。"],
     ],
-    related: ["themes-and-purchases", "guitartool-1-1-4", "offline-guitar-tools", "apple-watch-tuner"],
+    related: ["guitartool-1-1-6", "themes-and-purchases", "guitartool-1-1-4", "offline-guitar-tools"],
   },
 ];
 
 export const enRelease115Pages: LandingPage[] = [
   {
     slug: "guitartool-1-1-5",
-    title: "GuitarTool 1.1.5: the released update, themes and devices",
-    description: "GuitarTool’s public App Store version is 1.1.5, with Kinetic Garden and Pocket Jazz Theater as separate one-time purchases. Google Play’s public version is also Android and Wear OS 1.1.5. Core tools are free and offline, with no subscription.",
-    eyebrow: "GUITARTOOL 1.1.5 · APP STORE",
-    lead: "GuitarTool is a tuner, metronome and chord library for guitar and ukulele practice. The public App Store version is 1.1.5 for iPhone, iPad and Apple Watch. The public Google Play version is also Android and Wear OS 1.1.5. Core tools are free, work offline and need no ads, account or subscription.",
+    title: "GuitarTool 1.1.5: Kinetic Garden, Pocket Jazz Theater and that update",
+    description: "GuitarTool 1.1.5 was released on 16 November 2026 and added Kinetic Garden and Pocket Jazz Theater. The current public App Store version is 1.1.6. Google Play remains Android and Wear OS 1.1.5.",
+    eyebrow: "GUITARTOOL 1.1.5 · PREVIOUS APP STORE RELEASE",
+    lead: "This page records App Store 1.1.5, released on 16 November 2026. The current public App Store version is 1.1.6; see the 1.1.6 notes. Version 1.1.5 added Kinetic Garden and Pocket Jazz Theater. The public Google Play version remains Android and Wear OS 1.1.5. Core tools are free, work offline and need no ads, account or subscription.",
     proof: ["App Store 1.1.5", "Google Play 1.1.5", "No subscription"],
     showcase: {
       image: "/release-1.1.5/en-themes.webp",
@@ -76,10 +76,10 @@ export const enRelease115Pages: LandingPage[] = [
       },
     ],
     faq: [
-      ["Which version can I download now?", "On 18 November 2026, the public App Store lookup returned 1.1.5 in both the United States and China. On 29 November 2026, Play production tracks showed Android and Wear OS 1.1.5 published on 27 November 2026."],
+      ["Which version can I download now?", "On 14 December 2026, the public App Store lookup returned 1.1.6 in both the United States and China. The 1.1.5 release recorded on this page went live on 16 November 2026. Google Play remains the Android and Wear OS 1.1.5 release published on 27 November 2026."],
       ["Is Kinetic Garden a subscription?", "No. Kinetic Garden and Pocket Jazz Theater are separate one-time purchases, and each can be previewed. Tuning, the metronome and chords stay available without a theme purchase."],
       ["Does 1.1.5 upload practice audio or usage analytics?", "No. The microphone is used only for live on-device tuning and is not saved or uploaded. Version 1.1.5 does not initialize PostHog or send usage or diagnostic analytics events."],
     ],
-    related: ["themes-and-purchases", "guitartool-1-1-4", "offline-guitar-tools", "apple-watch-tuner"],
+    related: ["guitartool-1-1-6", "themes-and-purchases", "guitartool-1-1-4", "offline-guitar-tools"],
   },
 ];

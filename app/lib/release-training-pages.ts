@@ -1,8 +1,8 @@
 import type { LandingPage } from "@/app/lib/landing-pages";
-import { RELEASE_PUBLISHED } from "@/app/lib/site";
 
 // Source: shipped rhythm training; instructions updated for 1.1.3. Showcase images retain their 1.1.2 provenance.
-export const TRAINING_UPDATED = RELEASE_PUBLISHED;
+// Pinned to the 1.1.5 public release instant so a later App Store version does not rewrite this date.
+export const TRAINING_UPDATED = "2026-11-16T13:14:11+08:00";
 export const enReleaseTrainingPages: LandingPage[] = [
   {
     slug: "silent-bar-metronome",

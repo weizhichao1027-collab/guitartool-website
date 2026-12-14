@@ -1,4 +1,8 @@
-# Dependency audit — 2026-11-19
+# Dependency audit — 2026-12-14
+
+Publishing the App Store 1.1.6 pages failed the existing dependency gate on two advisories that were not in the 19 November lockfile. `cross-spawn` 7.0.x matched GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f, all fixed in 7.1.1 or later. A root override pins **7.1.2**, the latest 7.x release, and does not move to 8.0.0. The scoped minimatch override for `@typescript-eslint/typescript-estree` moves from **11.0.1** to **11.0.13**. Version 11.0.1 was inside GHSA-cf2h-pxjq-68xw (`>=11.0.0 <=11.0.6`) and GHSA-c859-jr93-m5j4 (`>=7.4.0 <=11.0.7`). Next, React and eslint-config-next stay on the 19 November pins. No advisory was allowlisted.
+
+## Dependency audit — 2026-11-19
 
 Publishing the App Store 1.1.5 pages failed `npm run audit:dependencies` on the unchanged lockfile. npm reported two active Next.js advisories, [GHSA-mfr8-8qww-v76h](https://github.com/advisories/GHSA-mfr8-8qww-v76h) and [GHSA-vc7v-qv4w-wrv8](https://github.com/advisories/GHSA-vc7v-qv4w-wrv8), affecting 16.4.3 through 16.4.4. Next and eslint-config-next are pinned to the patched **16.4.6** release. That is the same 16.4 line, not a new major. `next@16.4.6` has an empty npm advisory response.
 
