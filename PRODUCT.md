@@ -10,7 +10,7 @@ Guitar and ukulele players comparing an offline practice app, existing users loo
 
 ## Brand personality
 
-Focused, clear, playful. Preserve the established GuitarTool identity and actual app imagery. Source: README.md, MARKETING_HANDOFF.md and the existing homepages.
+Focused, clear, playful. Preserve the established GuitarTool identity and actual app imagery. Source: README.md, the app repository `APP交接文档.md` section 197, and the existing homepages.
 
 ## Anti-references
 

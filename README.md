@@ -48,7 +48,7 @@ npm run build:pages
 npm run audit:pages
 ```
 
-`npm run generate:chords` refreshes the popular-chord data. Successful Pages deployments notify IndexNow automatically. See [MARKETING_HANDOFF.md](./MARKETING_HANDOFF.md) for verified release, distribution and deployment records.
+`npm run generate:chords` refreshes the popular-chord data. Successful Pages deployments notify IndexNow automatically. Verified release, distribution and deployment records are in the app repository `APP交接文档.md`, section 197.
 
 ## Release maintenance
 
