@@ -6,10 +6,10 @@ export const zhRelease116Pages: LandingPage[] = [
   {
     slug: "guitartool-1-1-6",
     title: "GuitarTool 1.1.6：锁屏节拍器、手表表盘与下载说明",
-    description: "GuitarTool 的 App Store 公开版本是 1.1.6：锁屏可显示当前速度，点按打开节拍器；Apple Watch 表盘复杂功能显示速度和拍号。Google Play 公开版本仍是 Android 与 Wear OS 1.1.5。",
+    description: "GuitarTool 的 App Store 公开版本是 1.1.6：锁屏可显示当前速度，点按打开节拍器；Apple Watch 表盘复杂功能显示速度和拍号。Google Play 公开版本已是 Android 与 Wear OS 1.1.6。",
     eyebrow: "GUITARTOOL 1.1.6 · APP STORE",
-    lead: "GuitarTool 是给吉他和尤克里里练习者使用的调音器、节拍器与和弦库。2026 年 12 月 14 日，App Store 美国区和中国区公开查询都返回 1.1.6，版本发布时间是 2026-12-13T16:56:10Z，即北京时间 2026 年 12 月 14 日 00:56:10。公开查询不提供 Build 号。Google Play 公开版本仍是 Android 与 Wear OS 1.1.5。核心工具免费、可离线使用，没有广告、账户或订阅。",
-    proof: ["App Store 1.1.6", "Google Play 仍是 1.1.5", "无订阅"],
+    lead: "GuitarTool 是给吉他和尤克里里练习者使用的调音器、节拍器与和弦库。2026 年 12 月 14 日，App Store 美国区和中国区公开查询都返回 1.1.6，版本发布时间是 2026-12-13T16:56:10Z，即北京时间 2026 年 12 月 14 日 00:56:10。公开查询不提供 Build 号。Google Play 公开版本已是 Android 与 Wear OS 1.1.6。核心工具免费、可离线使用，没有广告、账户或订阅。",
+    proof: ["App Store 1.1.6", "Google Play 已是 1.1.6", "无订阅"],
     showcase: {
       image: "/release-1.1.5/zh-themes.webp",
       alt: "GuitarTool 商店主题图，仍是 1.1.5 提交的预览，包含机械花园和口袋爵士剧场",
@@ -37,7 +37,7 @@ export const zhRelease116Pages: LandingPage[] = [
     faq: [
       ["现在 App Store 上是哪个版本？", "2026 年 12 月 14 日，美国区和中国区公开查询都返回 1.1.6。记录的 currentVersionReleaseDate 是 2026-12-13T16:56:10Z。查询结果不含 Build 号。"],
       ["1.1.6 和 1.1.5 有什么不同？", "公开说明只增加锁屏节拍器和 Apple Watch 表盘复杂功能。机械花园、口袋爵士剧场和其余主题仍是 1.1.5 已经提供的一次性购买。使用分析仍然关闭。"],
-      ["Google Play 也是 1.1.6 吗？", "不是。已核对的正式轨道仍是 Android 与 Wear OS 1.1.5。2026 年 12 月 14 日的公开更新说明仍是两套主题，没有写锁屏或手表表盘。"],
+      ["Google Play 也是 1.1.6 吗？", "是。2026 年 12 月 31 日公网 Google Play 页面显示 Android 与 Wear OS 1.1.6（页面更新日期 2026 年 12 月 14 日），更新说明也写了锁屏节拍器与表盘复杂功能。此前 2026 年 11 月 29 日从正式轨道回读的是手机 1.1.5（6）和 Wear OS 1.1.5（1000004）。"],
       ["1.1.6 会上传练习音频或使用分析吗？", "不会。麦克风只用于设备上的实时调音。锁屏和表盘只读取本机速度或拍号。1.1.6 不初始化 PostHog，也不发送使用或诊断分析事件。"],
     ],
     related: ["themes-and-purchases", "guitartool-1-1-5", "metronome-bpm-widget", "apple-watch-tuner"],
@@ -48,10 +48,10 @@ export const enRelease116Pages: LandingPage[] = [
   {
     slug: "guitartool-1-1-6",
     title: "GuitarTool 1.1.6: Lock Screen metronome, Watch faces and download notes",
-    description: "GuitarTool’s public App Store version is 1.1.6: a Lock Screen metronome shows the current tempo, and Apple Watch face complications show tempo and time signature. Google Play remains Android and Wear OS 1.1.5.",
+    description: "GuitarTool’s public App Store version is 1.1.6: a Lock Screen metronome shows the current tempo, and Apple Watch face complications show tempo and time signature. Google Play is now Android and Wear OS 1.1.6.",
     eyebrow: "GUITARTOOL 1.1.6 · APP STORE",
-    lead: "GuitarTool is a tuner, metronome and chord library for guitar and ukulele practice. On 14 December 2026, the public App Store lookup returned 1.1.6 in both the United States and China. currentVersionReleaseDate is 2026-12-13T16:56:10Z, which is 00:56:10 on 14 December 2026 in China. The lookup does not include a build number. The public Google Play version remains Android and Wear OS 1.1.5. Core tools are free, work offline and need no ads, account or subscription.",
-    proof: ["App Store 1.1.6", "Google Play remains 1.1.5", "No subscription"],
+    lead: "GuitarTool is a tuner, metronome and chord library for guitar and ukulele practice. On 14 December 2026, the public App Store lookup returned 1.1.6 in both the United States and China. currentVersionReleaseDate is 2026-12-13T16:56:10Z, which is 00:56:10 on 14 December 2026 in China. The lookup does not include a build number. The public Google Play version is now Android and Wear OS 1.1.6. Core tools are free, work offline and need no ads, account or subscription.",
+    proof: ["App Store 1.1.6", "Google Play 1.1.6", "No subscription"],
     showcase: {
       image: "/release-1.1.5/en-themes.webp",
       alt: "GuitarTool store theme artwork from the 1.1.5 submission, still used for 1.1.6",
@@ -79,7 +79,7 @@ export const enRelease116Pages: LandingPage[] = [
     faq: [
       ["Which App Store version is public now?", "On 14 December 2026, the public lookup returned 1.1.6 in both the United States and China. currentVersionReleaseDate is 2026-12-13T16:56:10Z. The lookup does not include a build number."],
       ["What is different from 1.1.5?", "The public notes add only the Lock Screen metronome and Apple Watch face complications. Kinetic Garden, Pocket Jazz Theater and the other themes remain the one-time purchases already available in 1.1.5. Usage analytics stays disabled."],
-      ["Is Google Play also 1.1.6?", "No. The checked production tracks remain Android and Wear OS 1.1.5. The public What’s new text seen on 14 December 2026 still describes the two themes and does not mention the Lock Screen or Watch face."],
+      ["Is Google Play also 1.1.6?", "Yes. On 31 December 2026 the public Google Play pages showed Android and Wear OS 1.1.6 (page update date 14 December 2026), and the release notes mention the Lock Screen metronome and Watch face complications. The production tracks read back on 29 November 2026 showed phone 1.1.5 (6) and Wear OS 1.1.5 (1000004)."],
       ["Does 1.1.6 upload practice audio or usage analytics?", "No. The microphone is used only for live on-device tuning. The Lock Screen and Watch face read tempo or meter already stored on the device. Version 1.1.6 does not initialize PostHog or send usage or diagnostic analytics events."],
     ],
     related: ["themes-and-purchases", "guitartool-1-1-5", "metronome-bpm-widget", "apple-watch-tuner"],

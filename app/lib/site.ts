@@ -5,7 +5,7 @@ export const RELEASE_UPDATED = "2026-12-14";
 /** Apple public lookup currentVersionReleaseDate 2026-12-13T16:56:10Z. */
 export const RELEASE_PUBLISHED = "2026-12-14T00:56:10+08:00";
 export const PREVIOUS_RELEASE_UPDATED = "2026-10-26";
-export const ANDROID_PUBLIC_VERSION = "1.1.5";
+export const ANDROID_PUBLIC_VERSION = "1.1.6";
 export const PRIVACY_NOTICE_UPDATED = "2026-12-14";
 export const PRIVACY_NOTICE_GUIDE_SLUGS = ["offline-guitar-tools", "visual-metronome", "apple-watch-metronome"] as const;
 export const APP_STORE_URL = "https://apps.apple.com/app/id6761914163";

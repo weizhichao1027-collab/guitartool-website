@@ -84,9 +84,9 @@ export const zhRelease114Pages: LandingPage[] = [
   {
     "slug": "themes-and-purchases",
     "title": "GuitarTool 主题：预览、一次性购买与恢复",
-    "description": "GuitarTool 主题购买说明：四款免费外观。App Store 1.1.6 仍有十二套一次性主题，含机械花园与口袋爵士剧场。Google Play 公开的 1.1.5 同样是十二套。无订阅。",
+    "description": "GuitarTool 主题购买说明：四款免费外观。App Store 1.1.6 仍有十二套一次性主题，含机械花园与口袋爵士剧场。Google Play 公开的 1.1.6 同样是十二套。无订阅。",
     "eyebrow": "主题展厅 · 购买帮助",
-    "lead": "先在“个性化 → 主题展厅”预览，再选择需要的主题。四款基础外观免费。App Store 1.1.6 仍有十二套各自一次性购买的完整主题，包括机械花园和口袋爵士剧场。Google Play 当前公开的 1.1.5 同样有这十二套。购买一套不会解锁其余主题，也不影响免费的调音、节拍和和弦工具。没有订阅。",
+    "lead": "先在“个性化 → 主题展厅”预览，再选择需要的主题。四款基础外观免费。App Store 1.1.6 仍有十二套各自一次性购买的完整主题，包括机械花园和口袋爵士剧场。Google Play 当前公开的 1.1.6 同样有这十二套。购买一套不会解锁其余主题，也不影响免费的调音、节拍和和弦工具。没有订阅。",
     "proof": [
       "四款基础主题免费",
       "App Store 十二套一次性购买",
@@ -95,7 +95,7 @@ export const zhRelease114Pages: LandingPage[] = [
     "sections": [
       {
         "title": "完整主题有哪些？",
-        "body": "App Store 1.1.6 仍包含晨雾琴房、月面电台、纸上乐队、口袋合成器、黑胶夜场、琴匠测绘、玄玉声场、怪兽排练室、失重马戏团、布偶练习室、机械花园和口袋爵士剧场。1.1.4 加入后三款之前的三套角色主题；1.1.5 加入机械花园和口袋爵士剧场。完整主题用于 iPhone/iPad 的工具界面和和弦卡片；Watch 与小组件有专用布局。Google Play 公开的 1.1.5 同样包含机械花园和口袋爵士剧场。",
+        "body": "App Store 1.1.6 仍包含晨雾琴房、月面电台、纸上乐队、口袋合成器、黑胶夜场、琴匠测绘、玄玉声场、怪兽排练室、失重马戏团、布偶练习室、机械花园和口袋爵士剧场。1.1.4 加入后三款之前的三套角色主题；1.1.5 加入机械花园和口袋爵士剧场。完整主题用于 iPhone/iPad 的工具界面和和弦卡片；Watch 与小组件有专用布局。Google Play 公开的 1.1.6 同样包含机械花园和口袋爵士剧场。",
         "points": [
           "布偶练习室：布面、刺绣与猫咪",
           "怪兽排练室：黏土角色与节拍舞台",
@@ -235,9 +235,9 @@ export const enRelease114Pages: LandingPage[] = [
   {
     "slug": "themes-and-purchases",
     "title": "GuitarTool themes: preview, one-time purchase and restore",
-    "description": "GuitarTool theme purchases: four free looks. App Store 1.1.6 still has twelve one-time themes, including Kinetic Garden and Pocket Jazz Theater. The public Google Play 1.1.5 listing has the same twelve. No subscription.",
+    "description": "GuitarTool theme purchases: four free looks. App Store 1.1.6 still has twelve one-time themes, including Kinetic Garden and Pocket Jazz Theater. The public Google Play 1.1.6 listing has the same twelve. No subscription.",
     "eyebrow": "THEME GALLERY · PURCHASE HELP",
-    "lead": "Open Personalization → Theme Gallery and preview a theme before buying it. Four basic looks stay free. App Store 1.1.6 still has twelve separate one-time complete themes, including Kinetic Garden and Pocket Jazz Theater. The current public Google Play version, 1.1.5, has the same twelve. Buying one theme does not unlock the others or restrict the free tuner, metronome and chords. There is no subscription.",
+    "lead": "Open Personalization → Theme Gallery and preview a theme before buying it. Four basic looks stay free. App Store 1.1.6 still has twelve separate one-time complete themes, including Kinetic Garden and Pocket Jazz Theater. The current public Google Play version, 1.1.6, has the same twelve. Buying one theme does not unlock the others or restrict the free tuner, metronome and chords. There is no subscription.",
     "proof": [
       "Four free basic looks",
       "Twelve one-time themes on the App Store",
@@ -246,7 +246,7 @@ export const enRelease114Pages: LandingPage[] = [
     "sections": [
       {
         "title": "Which complete themes are available?",
-        "body": "App Store 1.1.6 still includes Morning Mist Studio, Lunar Radio, Paper Ensemble, Pocket Synth, Vinyl Afterhours, Luthier Atlas, Jade Resonance, Oddball Rehearsal, Zero Gravity Circus, Plush Practice Room, Kinetic Garden and Pocket Jazz Theater. Version 1.1.4 added the three character themes before the last two; 1.1.5 adds Kinetic Garden and Pocket Jazz Theater. Complete themes style iPhone/iPad tools and chord cards; Watch and widgets use dedicated layouts. The public Google Play 1.1.5 listing includes Kinetic Garden and Pocket Jazz Theater as well.",
+        "body": "App Store 1.1.6 still includes Morning Mist Studio, Lunar Radio, Paper Ensemble, Pocket Synth, Vinyl Afterhours, Luthier Atlas, Jade Resonance, Oddball Rehearsal, Zero Gravity Circus, Plush Practice Room, Kinetic Garden and Pocket Jazz Theater. Version 1.1.4 added the three character themes before the last two; 1.1.5 adds Kinetic Garden and Pocket Jazz Theater. Complete themes style iPhone/iPad tools and chord cards; Watch and widgets use dedicated layouts. The public Google Play 1.1.6 listing includes Kinetic Garden and Pocket Jazz Theater as well.",
         "points": [
           "Plush Practice Room: fabric, embroidery and a kitten",
           "Oddball Rehearsal: clay characters and a beat stage",

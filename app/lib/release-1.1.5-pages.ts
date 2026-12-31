@@ -6,10 +6,10 @@ export const zhRelease115Pages: LandingPage[] = [
   {
     slug: "guitartool-1-1-5",
     title: "GuitarTool 1.1.5：机械花园、口袋爵士剧场与当时的更新",
-    description: "GuitarTool 1.1.5 于 2026 年 11 月 16 日上架，加入机械花园与口袋爵士剧场。当前 App Store 公开版本是 1.1.6。Google Play 公开版本仍是 Android 与 Wear OS 1.1.5。",
+    description: "GuitarTool 1.1.5 于 2026 年 11 月 16 日上架，加入机械花园与口袋爵士剧场。当前 App Store 公开版本是 1.1.6。Google Play 公开版本已是 Android 与 Wear OS 1.1.6。",
     eyebrow: "GUITARTOOL 1.1.5 · 上一版 APP STORE",
-    lead: "本页记录 2026 年 11 月 16 日上架的 App Store 1.1.5。当前 App Store 公开版本是 1.1.6，见 1.1.6 更新说明。1.1.5 加入机械花园和口袋爵士剧场。Google Play 公开版本仍是 Android 与 Wear OS 1.1.5。核心工具免费、可离线使用，没有广告、账户或订阅。",
-    proof: ["App Store 1.1.5", "Google Play 1.1.5", "无订阅"],
+    lead: "本页记录 2026 年 11 月 16 日上架的 App Store 1.1.5。当前 App Store 公开版本是 1.1.6，见 1.1.6 更新说明。1.1.5 加入机械花园和口袋爵士剧场。Google Play 公开版本已是 Android 与 Wear OS 1.1.6。核心工具免费、可离线使用，没有广告、账户或订阅。",
+    proof: ["App Store 1.1.5", "Google Play 1.1.6", "无订阅"],
     showcase: {
       image: "/release-1.1.5/zh-themes.webp",
       alt: "GuitarTool 1.1.5 中文主题商店图，包含机械花园和口袋爵士剧场",
@@ -25,7 +25,7 @@ export const zhRelease115Pages: LandingPage[] = [
       },
       {
         title: "免费功能和付费主题怎么分？",
-        body: "调音、节拍器、和弦库、节奏训练和四款基础外观继续免费，并可离线使用。App Store 的 1.1.5 有十二套独立的一次性完整主题，素材在安装包里，解锁后不必再下载。Google Play 当前公开的 1.1.5 同样有十二套付费主题，包括机械花园和口袋爵士剧场。两个商店的购买分开管理。",
+        body: "调音、节拍器、和弦库、节奏训练和四款基础外观继续免费，并可离线使用。App Store 的 1.1.5 有十二套独立的一次性完整主题，素材在安装包里，解锁后不必再下载。Google Play 当前公开的 1.1.6 同样有十二套付费主题，包括机械花园和口袋爵士剧场。两个商店的购买分开管理。",
         points: ["晴空、星夜、松林、石墨免费", "买一套不会解锁其他主题", "购买或恢复通常需要联网"],
       },
       {
@@ -35,7 +35,7 @@ export const zhRelease115Pages: LandingPage[] = [
       },
     ],
     faq: [
-      ["现在哪个版本可以下载？", "2026 年 12 月 14 日，App Store 美国区和中国区公开查询返回 1.1.6。本页记录的 1.1.5 已于 2026 年 11 月 16 日上架。Google Play 公开版本仍是 11 月 27 日发布的 Android 与 Wear OS 1.1.5。"],
+      ["现在哪个版本可以下载？", "2026 年 12 月 14 日，App Store 美国区和中国区公开查询返回 1.1.6。本页记录的 1.1.5 已于 2026 年 11 月 16 日上架。Google Play 公开版本是 Android 与 Wear OS 1.1.6（页面更新日期 2026 年 12 月 14 日）。"],
       ["机械花园需要订阅吗？", "不需要。机械花园和口袋爵士剧场都是单独的一次性购买，可以先预览。调音、节拍和和弦工具不因未购买主题而锁定。"],
       ["1.1.5 会上传练习音频或使用分析吗？", "不会。麦克风只用于设备上的实时调音，不保存或上传。1.1.5 不初始化 PostHog，也不发送使用或诊断分析事件。"],
     ],
@@ -47,10 +47,10 @@ export const enRelease115Pages: LandingPage[] = [
   {
     slug: "guitartool-1-1-5",
     title: "GuitarTool 1.1.5: Kinetic Garden, Pocket Jazz Theater and that update",
-    description: "GuitarTool 1.1.5 was released on 16 November 2026 and added Kinetic Garden and Pocket Jazz Theater. The current public App Store version is 1.1.6. Google Play remains Android and Wear OS 1.1.5.",
+    description: "GuitarTool 1.1.5 was released on 16 November 2026 and added Kinetic Garden and Pocket Jazz Theater. The current public App Store version is 1.1.6. Google Play is now Android and Wear OS 1.1.6.",
     eyebrow: "GUITARTOOL 1.1.5 · PREVIOUS APP STORE RELEASE",
-    lead: "This page records App Store 1.1.5, released on 16 November 2026. The current public App Store version is 1.1.6; see the 1.1.6 notes. Version 1.1.5 added Kinetic Garden and Pocket Jazz Theater. The public Google Play version remains Android and Wear OS 1.1.5. Core tools are free, work offline and need no ads, account or subscription.",
-    proof: ["App Store 1.1.5", "Google Play 1.1.5", "No subscription"],
+    lead: "This page records App Store 1.1.5, released on 16 November 2026. The current public App Store version is 1.1.6; see the 1.1.6 notes. Version 1.1.5 added Kinetic Garden and Pocket Jazz Theater. The public Google Play version is now Android and Wear OS 1.1.6. Core tools are free, work offline and need no ads, account or subscription.",
+    proof: ["App Store 1.1.5", "Google Play 1.1.6", "No subscription"],
     showcase: {
       image: "/release-1.1.5/en-themes.webp",
       alt: "GuitarTool 1.1.5 theme artwork, including Kinetic Garden and Pocket Jazz Theater",
@@ -66,7 +66,7 @@ export const enRelease115Pages: LandingPage[] = [
       },
       {
         title: "What stays free, and what is purchased?",
-        body: "Tuning, the metronome, chords, rhythm training and four basic looks stay free and work offline. App Store 1.1.5 has twelve separate one-time complete themes. Their artwork is bundled and needs no extra download after unlock. The current Google Play listing, version 1.1.5, also has twelve one-time themes, including Kinetic Garden and Pocket Jazz Theater. App Store and Google Play purchases are managed separately.",
+        body: "Tuning, the metronome, chords, rhythm training and four basic looks stay free and work offline. App Store 1.1.5 has twelve separate one-time complete themes. Their artwork is bundled and needs no extra download after unlock. The current Google Play listing, version 1.1.6, also has twelve one-time themes, including Kinetic Garden and Pocket Jazz Theater. App Store and Google Play purchases are managed separately.",
         points: ["Clear Sky, Starlight, Pine and Graphite remain free", "One purchase unlocks one theme", "Buying or restoring usually needs a connection"],
       },
       {
@@ -76,7 +76,7 @@ export const enRelease115Pages: LandingPage[] = [
       },
     ],
     faq: [
-      ["Which version can I download now?", "On 14 December 2026, the public App Store lookup returned 1.1.6 in both the United States and China. The 1.1.5 release recorded on this page went live on 16 November 2026. Google Play remains the Android and Wear OS 1.1.5 release published on 27 November 2026."],
+      ["Which version can I download now?", "On 14 December 2026, the public App Store lookup returned 1.1.6 in both the United States and China. The 1.1.5 release recorded on this page went live on 16 November 2026. Google Play is now the Android and Wear OS 1.1.6 release."],
       ["Is Kinetic Garden a subscription?", "No. Kinetic Garden and Pocket Jazz Theater are separate one-time purchases, and each can be previewed. Tuning, the metronome and chords stay available without a theme purchase."],
       ["Does 1.1.5 upload practice audio or usage analytics?", "No. The microphone is used only for live on-device tuning and is not saved or uploaded. Version 1.1.5 does not initialize PostHog or send usage or diagnostic analytics events."],
     ],

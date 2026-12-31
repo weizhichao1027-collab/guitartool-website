@@ -77,5 +77,5 @@ for (const prefix of ['', '/en']) {
   assert.ok(support.includes('themes-and-purchases') && support.includes('Android') && support.includes('PostHog'), 'Incomplete support scope');
 }
 const llms = await readFile(path.join(root, 'llms.txt'), 'utf8');
-assert.ok(llms.includes('App Store version: 1.1.6') && llms.includes('Google Play version: Android and Wear OS 1.1.5'), 'llms.txt is missing the checked store versions');
+assert.ok(llms.includes('App Store version: 1.1.6') && llms.includes('Google Play version: Android and Wear OS 1.1.6'), 'llms.txt is missing the checked store versions');
 console.log(`Release SEO audit passed: ${urls.length} canonical pages, 13 localized release pages, 16 release guides, ${images.length} image entries.`);
